@@ -134,3 +134,68 @@ body.mineral-flood .legend{border-radius:4px!important}
  .mineral-v2 .mineral-flood-head .institutional img{max-width:58px!important;max-height:28px!important}
  .mineral-v2 .mineral-flood-title h2{font-size:14px!important}
 }
+
+/* Mineral: área de trabajo dividida y contraste. */
+.mineral-hydro #app>main{position:relative;display:flex!important;min-height:0;--analysis-width:50%;gap:0!important}
+.mineral-hydro #app>main>#screen-monitor.active{flex:1 1 0;min-width:0;min-height:0}
+.mineral-hydro #app>main>.screen:not(#screen-monitor){display:none!important}
+.mineral-hydro #app>main.mineral-split>.screen.active:not(#screen-monitor){display:flex!important;flex-direction:column;flex:0 0 var(--analysis-width);width:var(--analysis-width);min-width:0;min-height:0;overflow:hidden!important;border-left:1px solid var(--line);background:var(--panel)}
+.mineral-hydro #app>main.mineral-split>.screen.active:not(#screen-monitor)>.workspace{flex:1;min-height:0;min-width:0;overflow:auto!important;width:100%;padding:12px!important}
+.mineral-hydro #app>main.mineral-full>#screen-monitor{display:none!important}
+.mineral-hydro #app>main.mineral-full>.screen.active:not(#screen-monitor){flex:1 1 100%;width:100%}
+.mineral-analysis-bar{display:flex;align-items:center;gap:6px;flex:0 0 auto;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--panel);color:var(--text)}
+.mineral-analysis-bar strong{flex:1;min-width:0;font-size:12px}.mineral-analysis-bar button{background:var(--bg)!important;color:var(--text)!important;border:1px solid var(--line)!important;padding:6px 10px;cursor:pointer}
+.mineral-splitter{flex:0 0 9px;cursor:col-resize;touch-action:none;background:var(--line);position:relative;z-index:1100;outline-offset:-2px}.mineral-splitter:after{content:'';position:absolute;left:3px;top:calc(50% - 16px);width:3px;height:32px;background:var(--muted);border-radius:2px}.mineral-splitter:hover,.mineral-splitter.dragging,.mineral-splitter:focus-visible{background:var(--mineral-accent)}.mineral-splitter[hidden]{display:none!important}
+body.mineral-v2.mineral-hydro #sidebar-monitor{display:block!important;visibility:visible!important;position:relative!important;inset:auto!important;width:auto!important;max-width:none!important;overflow:auto!important;background:var(--panel)!important}
+body.mineral-v2.mineral-hydro.mineral-collapsed #sidebar-monitor{display:none!important}
+body.mineral-v2.mineral-hydro .mineral-split #screen-monitor.active{grid-template-areas:'map';grid-template-columns:minmax(0,1fr)!important}
+body.mineral-v2.mineral-hydro .mineral-split #sidebar-monitor{display:none!important}
+body.mineral-v2 .header-meta:not([hidden]) .header-views-card{display:block!important}
+body.mineral-v2 .mineral-info-flyout:not([hidden]){display:flex!important;background:var(--panel)!important}
+body.mineral-light .workspace,body.mineral-light .sidebar,body.mineral-light .panel{color:var(--text)!important}
+body.mineral-light :is(.workspace,.sidebar,.map-filter-box,.header-meta,.map-legend) :is(p,span,small,label,th,td,h1,h2,h3,h4,b,strong){color:inherit}
+body.mineral-light :is(.workspace,.sidebar,.map-filter-box,.header-meta,.map-legend) :is(.muted,.small,.sub,.hint,.notice){color:#625e66!important}
+body.mineral-light :is(.station-row,.river-section,.metric,.ops-card,.header-info-card,.header-views-card,.map-filter-box,.consult-calendar){background:#f8f6f0!important;color:#343139!important}
+body.mineral-light :is(.workspace,.sidebar) a{color:#694f18!important}
+body.mineral-light #views-dialog{background:#f8f6f0!important;color:#343139!important}body.mineral-light #views-dialog :is(span,small,p,h2,h3,strong){color:#343139!important}
+@media(max-width:850px){.mineral-hydro #app>main{display:flex!important;flex-direction:column;overflow:visible!important}.mineral-hydro #app>main.mineral-split>.screen.active:not(#screen-monitor){width:100%;flex:auto;min-height:45dvh;max-height:75dvh}.mineral-hydro .mineral-splitter{display:none!important}.mineral-hydro #app>main.mineral-full>.screen.active:not(#screen-monitor){max-height:none}.mineral-hydro #app>main.mineral-split #map{height:45dvh!important}.mineral-hydro .mineral-split #screen-monitor.active{grid-template-areas:'map' 'key'!important}.mineral-hydro .mineral-rail{flex-wrap:wrap}}
+/* Contraste de elementos con colores fijos del gráfico original. */
+body.mineral-light .history-extreme.known-min strong{color:#496579!important}
+body.mineral-light .history-extreme.known-max strong,body.mineral-light .previous-extreme{color:#795516!important}
+body.mineral-light .history-extreme.new-max strong,body.mineral-light .extreme-max,body.mineral-light .record-legend b{color:#75439b!important}
+body.mineral-light .history-extreme.new-min strong,body.mineral-light .extreme-min{color:#a03d70!important}
+body.mineral-light .history-chart-viewport svg text[fill="#b8c8d5"]{fill:#504d55!important}
+body.mineral-light .history-chart-viewport svg text[fill="#e3bd70"]{fill:#795516!important}
+body.mineral-light .history-chart-viewport svg text[fill="#a5b8c7"]{fill:#496579!important}
+body.mineral-light .history-chart-viewport svg text[fill="#d8b4fe"]{fill:#75439b!important}
+body.mineral-light .history-chart-viewport svg text[fill="#efa0c6"]{fill:#a03d70!important}
+body.mineral-light .history-chart-viewport svg line[stroke="#ffffff16"]{stroke:#d0cbc3!important}
+body.mineral-light .history-chart-viewport svg path[stroke="#73c6c1"]{stroke:#237c78!important}
+body.mineral-light .map-legend-kicker{color:#526936!important}
+body.mineral-light .map-legend-arrow.up{color:#a83126!important}body.mineral-light .map-legend-arrow.down{color:#176f6a!important}body.mineral-light .map-legend-arrow.stable{color:#795516!important}
+body.mineral-v2.mineral-hydro #app>header .brand-text .sub{display:none!important}
+body.mineral-v2.mineral-hydro #app>header .brand{min-height:0!important;padding:0!important}
+body.mineral-v2.mineral-hydro #app>header .top{min-height:0!important;padding:0!important}
+body.mineral-v2.mineral-hydro #app>main{height:100%!important;min-height:0!important}
+body.mineral-v2.mineral-hydro #app>main>#screen-monitor.active{height:100%!important;min-height:0!important}
+
+
+#hydro-alerts{padding:16px;margin:0 0 14px;border:1px solid #615969;border-radius:5px;background:#302d37;color:#eeeae5;font:13px Inter,Arial,sans-serif}body.mineral-light #hydro-alerts{background:#faf8f2;color:#302d37;border-color:#b9b2a6}#hydro-alerts h2{font-size:19px;margin:0 0 6px;color:inherit}#hydro-alerts p,#hydro-alerts small{color:inherit;line-height:1.5}#hydro-alerts .ha-counts{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}#hydro-alerts button,#hydro-alerts select{font:inherit;color:inherit;background:transparent;border:1px solid #85808a;border-radius:3px;padding:7px;cursor:pointer}#hydro-alerts button[aria-pressed=true]{outline:2px solid currentColor}#hydro-alerts .ha-row{padding:10px 0;border-top:1px solid #8885}#hydro-alerts .ha-label{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}#hydro-alerts .ha-track{height:22px;position:relative;margin:8px 0;border:1px solid #8887;overflow:hidden}#hydro-alerts .ha-band{position:absolute;top:0;bottom:0;opacity:.23}#hydro-alerts .ha-fill{position:absolute;top:5px;bottom:5px;border:1px solid #fff8}#hydro-alerts .ha-threshold{position:absolute;top:0;bottom:0;border-left:1px dashed currentColor}#hydro-alerts a{color:inherit;text-decoration:underline}#hydro-alerts .ha-note{border-left:3px solid #bfa76a;padding:7px 10px}#hydro-alerts .ha-state{font-weight:700;border-left:5px solid var(--c);padding-left:6px}#hydro-alerts .ha-control{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#hydro-alerts .ha-axis{display:flex;justify-content:space-between;font-size:11px}#hydro-alerts .ha-uncovered{margin-top:12px}#hydro-alerts .ha-uncovered li{margin:5px 0}
+
+/* Ajuste intrínseco de contenidos: sin recortes ni elipsis en tarjetas. */
+#hydro-alerts{box-sizing:border-box;min-width:0;max-width:100%;padding:clamp(10px,2vw,16px);flex:0 0 auto;max-height:none;overflow:visible;container-type:inline-size}
+#hydro-alerts :is(h2,p,small,b,span,summary,li,a,label,button){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;hyphens:auto;text-overflow:clip}
+#hydro-alerts .ha-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr));align-items:stretch}
+#hydro-alerts .ha-counts button{display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:left;min-height:40px;height:auto;line-height:1.3}
+#hydro-alerts .ha-counts button b{flex-shrink:0}
+#hydro-alerts .ha-label>span{flex:0 1 auto;line-height:1.6}
+#hydro-alerts .ha-control label{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#hydro-alerts .ha-control select{background:var(--panel);color:var(--text);max-width:100%}
+#hydro-alerts .ha-note{overflow-wrap:anywhere}
+#hydro-alerts .ha-row small{display:block}
+.mineral-hydro :is(.workspace,.sidebar,.header-meta,#views-dialog,.mineral-analysis-bar) :is(.card,.metric,.ops-card,.history-extreme,.header-info-card,.header-views-card,.panel,.stat,.kpi){min-width:0;max-width:100%;height:auto;overflow-wrap:anywhere}
+.mineral-hydro :is(.card,.metric,.ops-card,.history-extreme,.header-info-card,.header-views-card,.stat,.kpi) :is(h2,h3,h4,p,span,small,strong,b,label){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-overflow:clip}
+.mineral-hydro .mineral-analysis-bar{flex-wrap:wrap}.mineral-hydro .mineral-analysis-bar strong{overflow-wrap:anywhere;white-space:normal}
+.mineral-hydro #screen-ops{overflow:auto!important}.mineral-hydro #screen-ops>.workspace{flex:0 0 auto!important;overflow:visible!important;min-width:0}
+.mineral-hydro #screen-ops .mineral-analysis-bar{position:sticky;top:0;z-index:4}
+@container (max-width:240px){#hydro-alerts .ha-counts{grid-template-columns:1fr}#hydro-alerts h2{font-size:16px}}

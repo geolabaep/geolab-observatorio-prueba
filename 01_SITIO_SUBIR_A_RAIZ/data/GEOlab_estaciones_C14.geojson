@@ -1,0 +1,1005 @@
+{
+  "type": "FeatureCollection",
+  "name": "estaciones_hidrometricas_geolab_c14",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "puerto_ladario",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.60194,
+          -19.005
+        ]
+      },
+      "properties": {
+        "id": "puerto_ladario",
+        "nombre": "Puerto Ladario - Brasil",
+        "rio": "Río Paraguay",
+        "lat_original": -19.0053,
+        "lon_original": -57.5975,
+        "codigo": "2000082001",
+        "latitud": -19.005,
+        "longitud": -57.60194,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/1/puerto-ladario-brasil",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 0.469,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "caceres",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.7022,
+          -16.0761
+        ]
+      },
+      "properties": {
+        "id": "caceres",
+        "nombre": "Cáceres - Brasil",
+        "rio": "Río Paraguay",
+        "lat_original": -16.0742,
+        "lon_original": -57.6786,
+        "codigo": "2000082003",
+        "latitud": -16.0761,
+        "longitud": -57.7022,
+        "estado_geo": "provisional",
+        "fuente": "UFSC · HidroAPP / ANA 66070004",
+        "url": "https://www.labhidro.ufsc.br/hidroapp/hidroapp_data/DADOS/66070004/66070004.html",
+        "fuente_alternativa": "MADES/SIAGUAPY (sin coordenadas)",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/3/caceres-brasil",
+        "observacion": "Correspondencia por nombre, río y municipio; falta homologar código DMH con ANA.",
+        "desplazamiento_km": 2.534,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puerto_murtinho",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.8911,
+          -21.7003
+        ]
+      },
+      "properties": {
+        "id": "puerto_murtinho",
+        "nombre": "Puerto Murtinho - Brasil",
+        "rio": "Río Paraguay",
+        "lat_original": -21.7042,
+        "lon_original": -57.8867,
+        "codigo": "2000082002",
+        "latitud": -21.7003,
+        "longitud": -57.8911,
+        "estado_geo": "provisional",
+        "fuente": "UFSC · HidroAPP / ANA 67100000",
+        "url": "https://www.labhidro.ufsc.br/hidroapp/hidroapp_data/DADOS/67100000/67100000.html",
+        "fuente_alternativa": "MADES/SIAGUAPY (sin coordenadas)",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/2/puerto-murtinho-brasil",
+        "observacion": "Correspondencia por nombre, río y municipio; falta homologar código DMH con ANA.",
+        "desplazamiento_km": 0.628,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "isla_margarita",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.893181,
+          -21.691728
+        ]
+      },
+      "properties": {
+        "id": "isla_margarita",
+        "nombre": "Isla Margarita",
+        "rio": "Río Paraguay",
+        "lat_original": -20.65,
+        "lon_original": -58.15,
+        "codigo": "2000086009",
+        "latitud": -21.691728,
+        "longitud": -57.893181,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/4/isla-margarita",
+        "latitud_alternativa": -21.6246151,
+        "longitud_alternativa": -57.9727067,
+        "diferencia_fuentes_km": 11.09,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 11.09 km; requiere contraste institucional.",
+        "desplazamiento_km": 118.383,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fuerte_olimpo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.869614,
+          -21.043411
+        ]
+      },
+      "properties": {
+        "id": "fuerte_olimpo",
+        "nombre": "Fuerte Olimpo",
+        "rio": "Río Paraguay",
+        "lat_original": -21.0433,
+        "lon_original": -57.8722,
+        "codigo": "2000086010",
+        "latitud": -21.043411,
+        "longitud": -57.869614,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/5/fuerte-olimpo",
+        "latitud_alternativa": -21.0375,
+        "longitud_alternativa": -57.87083333,
+        "diferencia_fuentes_km": 0.667,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo.",
+        "desplazamiento_km": 0.269,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bahia_negra",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.167569,
+          -20.229764
+        ]
+      },
+      "properties": {
+        "id": "bahia_negra",
+        "nombre": "Bahía Negra",
+        "rio": "Río Paraguay",
+        "lat_original": -20.2333,
+        "lon_original": -58.1667,
+        "codigo": "2000086033",
+        "latitud": -20.229764,
+        "longitud": -58.167569,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/6/bahia-negra",
+        "latitud_alternativa": -20.227,
+        "longitud_alternativa": -58.3,
+        "diferencia_fuentes_km": 13.842,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 13.84 km; requiere contraste institucional.",
+        "desplazamiento_km": 0.402,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vallemi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.958864,
+          -22.158211
+        ]
+      },
+      "properties": {
+        "id": "vallemi",
+        "nombre": "Vallemi",
+        "rio": "Río Paraguay",
+        "lat_original": -21.9667,
+        "lon_original": -57.9333,
+        "codigo": "2000086088",
+        "latitud": -22.158211,
+        "longitud": -57.958864,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/7/vallemi",
+        "latitud_alternativa": -22.1346626,
+        "longitud_alternativa": -58.046136,
+        "diferencia_fuentes_km": 9.373,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 9.37 km; requiere contraste institucional.",
+        "desplazamiento_km": 21.37,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "concepcion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.454594,
+          -23.407464
+        ]
+      },
+      "properties": {
+        "id": "concepcion",
+        "nombre": "Concepción",
+        "rio": "Río Paraguay",
+        "lat_original": -23.4067,
+        "lon_original": -57.4344,
+        "codigo": "2000086134",
+        "latitud": -23.407464,
+        "longitud": -57.454594,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/8/concepcion",
+        "latitud_alternativa": -23.44,
+        "longitud_alternativa": -57.43,
+        "diferencia_fuentes_km": 4.393,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 4.39 km; requiere contraste institucional. La extracción de texto del anuario contiene un carácter residual junto a los segundos de latitud; se interpretó 26,87 segundos.",
+        "desplazamiento_km": 2.066,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rosario",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.146,
+          -24.448525
+        ]
+      },
+      "properties": {
+        "id": "rosario",
+        "nombre": "Rosario",
+        "rio": "Río Paraguay",
+        "lat_original": -24.4667,
+        "lon_original": -57.1167,
+        "codigo": "2000086183",
+        "latitud": -24.448525,
+        "longitud": -57.146,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/9/rosario",
+        "latitud_alternativa": -24.427809,
+        "longitud_alternativa": -57.165856,
+        "diferencia_fuentes_km": 3.053,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 3.05 km; requiere contraste institucional.",
+        "desplazamiento_km": 3.589,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puerto_antequera",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.17,
+          -24.1
+        ]
+      },
+      "properties": {
+        "id": "puerto_antequera",
+        "nombre": "Puerto Antequera",
+        "rio": "Río Paraguay",
+        "lat_original": -24.85,
+        "lon_original": -57.25,
+        "codigo": "2000086184",
+        "latitud": -24.1,
+        "longitud": -57.17,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/10/puerto-antequera",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 83.469,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "villeta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.575511,
+          -25.505678
+        ]
+      },
+      "properties": {
+        "id": "villeta",
+        "nombre": "Villeta",
+        "rio": "Río Paraguay",
+        "lat_original": -25.5167,
+        "lon_original": -57.5667,
+        "codigo": "2000086211",
+        "latitud": -25.505678,
+        "longitud": -57.575511,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/11/villeta",
+        "latitud_alternativa": -25.506747,
+        "longitud_alternativa": -57.575242,
+        "diferencia_fuentes_km": 0.121,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo.",
+        "desplazamiento_km": 1.508,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asuncion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.640603,
+          -25.275981
+        ]
+      },
+      "properties": {
+        "id": "asuncion",
+        "nombre": "Asunción",
+        "rio": "Río Paraguay",
+        "lat_original": -25.2637,
+        "lon_original": -57.5759,
+        "codigo": "2000086218",
+        "latitud": -25.275981,
+        "longitud": -57.640603,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/12/asuncion",
+        "latitud_alternativa": -25.235,
+        "longitud_alternativa": -57.514,
+        "diferencia_fuentes_km": 13.538,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 13.54 km; requiere contraste institucional.",
+        "desplazamiento_km": 6.658,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ita_enramada",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.64,
+          -25.356111
+        ]
+      },
+      "properties": {
+        "id": "ita_enramada",
+        "nombre": "Ita Enramada",
+        "rio": "Río Paraguay",
+        "lat_original": -25.35,
+        "lon_original": -57.62,
+        "codigo": "2000086219",
+        "latitud": -25.356111,
+        "longitud": -57.64,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/13/ita-enramada",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 2.124,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "humaita",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50222,
+          -27.07
+        ]
+      },
+      "properties": {
+        "id": "humaita",
+        "nombre": "Humaitá",
+        "rio": "Río Paraguay",
+        "lat_original": -25.9,
+        "lon_original": -57.9,
+        "codigo": "2000086252",
+        "latitud": -27.07,
+        "longitud": -58.50222,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/14/humaita",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 142.86,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alberdi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.138256,
+          -26.182961
+        ]
+      },
+      "properties": {
+        "id": "alberdi",
+        "nombre": "Alberdi",
+        "rio": "Río Paraguay",
+        "lat_original": -26.1667,
+        "lon_original": -58.2167,
+        "codigo": "2000086254",
+        "latitud": -26.182961,
+        "longitud": -58.138256,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/15/alberdi",
+        "latitud_alternativa": -26.1667,
+        "longitud_alternativa": -58.15,
+        "diferencia_fuentes_km": 2.15,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 2.15 km; requiere contraste institucional.",
+        "desplazamiento_km": 8.046,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pilar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.328864,
+          -26.869061
+        ]
+      },
+      "properties": {
+        "id": "pilar",
+        "nombre": "Pilar",
+        "rio": "Río Paraguay",
+        "lat_original": -26.8667,
+        "lon_original": -58.3,
+        "codigo": "2000086255",
+        "latitud": -26.869061,
+        "longitud": -58.328864,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=9",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/16/pilar",
+        "latitud_alternativa": -26.881,
+        "longitud_alternativa": -58.318,
+        "diferencia_fuentes_km": 1.707,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 1.71 km; requiere contraste institucional.",
+        "desplazamiento_km": 2.88,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puerto_tigre",
+      "geometry": null,
+      "properties": {
+        "id": "puerto_tigre",
+        "nombre": "Puerto Tigre",
+        "rio": "Río Paraná",
+        "lat_original": -23.65,
+        "lon_original": -54.58,
+        "codigo": "2000086209",
+        "latitud": null,
+        "longitud": null,
+        "estado_geo": "pendiente",
+        "fuente": "MADES · SIAGUAPY (sin coordenadas)",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/17/puerto-tigre",
+        "observacion": "La ficha no publica coordenadas. El punto anterior no se utiliza para evitar una ubicación engañosa; se mantiene la serie hidrométrica.",
+        "desplazamiento_km": null,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salto_guaira",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.298519,
+          -24.277497
+        ]
+      },
+      "properties": {
+        "id": "salto_guaira",
+        "nombre": "Salto del Guairá",
+        "rio": "Río Paraná",
+        "lat_original": -24.0733,
+        "lon_original": -54.2833,
+        "codigo": "2000086210",
+        "latitud": -24.277497,
+        "longitud": -54.298519,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/18/salto-del-guaira",
+        "latitud_alternativa": -24.032,
+        "longitud_alternativa": -54.353,
+        "diferencia_fuentes_km": 27.749,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 27.75 km; requiere contraste institucional.",
+        "desplazamiento_km": 22.67,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cde",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.605433,
+          -25.51205
+        ]
+      },
+      "properties": {
+        "id": "cde",
+        "nombre": "Ciudad del Este",
+        "rio": "Río Paraná",
+        "lat_original": -25.5167,
+        "lon_original": -54.6167,
+        "codigo": "2000086248",
+        "latitud": -25.51205,
+        "longitud": -54.605433,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/19/ciudad-del-este",
+        "latitud_alternativa": -25.519,
+        "longitud_alternativa": -54.612,
+        "diferencia_fuentes_km": 1.014,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 1.01 km; requiere contraste institucional.",
+        "desplazamiento_km": 1.244,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ita_piru",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.567864,
+          -27.287886
+        ]
+      },
+      "properties": {
+        "id": "ita_piru",
+        "nombre": "Ita Pirú",
+        "rio": "Río Paraná",
+        "lat_original": -27.35,
+        "lon_original": -56.85,
+        "codigo": "2000086257",
+        "latitud": -27.287886,
+        "longitud": -58.567864,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/21/ita-piru",
+        "latitud_alternativa": -27.287888,
+        "longitud_alternativa": -58.567863,
+        "diferencia_fuentes_km": 0.0,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo.",
+        "desplazamiento_km": 170.161,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ayolas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.852547,
+          -27.398206
+        ]
+      },
+      "properties": {
+        "id": "ayolas",
+        "nombre": "Ayolas",
+        "rio": "Río Paraná",
+        "lat_original": -27.3833,
+        "lon_original": -56.85,
+        "codigo": "2000086261",
+        "latitud": -27.398206,
+        "longitud": -56.852547,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/23/ayolas",
+        "latitud_alternativa": -27.31,
+        "longitud_alternativa": -56.94,
+        "diferencia_fuentes_km": 13.054,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 13.05 km; requiere contraste institucional.",
+        "desplazamiento_km": 1.671,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cerrito",
+      "geometry": null,
+      "properties": {
+        "id": "cerrito",
+        "nombre": "Cerrito",
+        "rio": "Río Paraná",
+        "lat_original": -27.15,
+        "lon_original": -55.75,
+        "codigo": "2000086253",
+        "latitud": null,
+        "longitud": null,
+        "estado_geo": "pendiente",
+        "fuente": "MADES · SIAGUAPY (sin coordenadas)",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/20/cerrito",
+        "observacion": "La ficha no publica coordenadas. El punto anterior no se utiliza para evitar una ubicación engañosa; se mantiene la serie hidrométrica.",
+        "desplazamiento_km": null,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "san_cosme",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.35,
+          -27.305
+        ]
+      },
+      "properties": {
+        "id": "san_cosme",
+        "nombre": "San Cosme y San Damián",
+        "rio": "Río Paraná",
+        "lat_original": -27.2833,
+        "lon_original": -56.3667,
+        "codigo": "2000086295",
+        "latitud": -27.305,
+        "longitud": -56.35,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/27/san-cosme-y-san-damian",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 2.918,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "encarnacion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.856244,
+          -27.36775
+        ]
+      },
+      "properties": {
+        "id": "encarnacion",
+        "nombre": "Encarnación",
+        "rio": "Río Paraná",
+        "lat_original": -27.3333,
+        "lon_original": -55.8667,
+        "codigo": "2000086297",
+        "latitud": -27.36775,
+        "longitud": -55.856244,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/28/encarnacion",
+        "latitud_alternativa": -27.305,
+        "longitud_alternativa": -55.886,
+        "diferencia_fuentes_km": 7.551,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo. Diferencia con SIAGUAPY: 7.55 km; requiere contraste institucional.",
+        "desplazamiento_km": 3.955,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paso_patria",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.55,
+          -27.25
+        ]
+      },
+      "properties": {
+        "id": "paso_patria",
+        "nombre": "Paso de Patria",
+        "rio": "Río Paraná",
+        "lat_original": -27.35,
+        "lon_original": -58.2,
+        "codigo": "2000086258",
+        "latitud": -27.25,
+        "longitud": -58.55,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/22/paso-de-patria",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 36.375,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coratei",
+      "geometry": null,
+      "properties": {
+        "id": "coratei",
+        "nombre": "Coratei",
+        "rio": "Río Paraná",
+        "lat_original": -27.3,
+        "lon_original": -58.15,
+        "codigo": "2000086264",
+        "latitud": null,
+        "longitud": null,
+        "estado_geo": "pendiente",
+        "fuente": "MADES · SIAGUAPY (sin coordenadas)",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/25/coratei",
+        "observacion": "La ficha no publica coordenadas. El punto anterior no se utiliza para evitar una ubicación engañosa; se mantiene la serie hidrométrica.",
+        "desplazamiento_km": null,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ita_cora",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.213672,
+          -27.235308
+        ]
+      },
+      "properties": {
+        "id": "ita_cora",
+        "nombre": "Ita Corá",
+        "rio": "Río Paraná",
+        "lat_original": -27.28,
+        "lon_original": -58.05,
+        "codigo": "2000086288",
+        "latitud": -27.235308,
+        "longitud": -58.213672,
+        "estado_geo": "documentada",
+        "fuente": "DMH/DINAC · Anuario Hidrológico 2024",
+        "url": "https://www.meteorologia.gov.py/wp-content/uploads/2025/06/ANUARIO-_HIDROLOGICO_2024.pdf#page=10",
+        "fuente_alternativa": "MADES/SIAGUAPY",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/26/ita-cora",
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null,
+        "observacion": "Se priorizó el Anuario DMH 2024 por su identificación de la estación y código OMM. Ubicación documental, sin levantamiento de campo.",
+        "desplazamiento_km": 16.948,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "panchito_lopez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.288971,
+          -27.389603
+        ]
+      },
+      "properties": {
+        "id": "panchito_lopez",
+        "nombre": "Panchito López",
+        "rio": "Río Paraná",
+        "lat_original": -27.32,
+        "lon_original": -58.28,
+        "codigo": "2000086263",
+        "latitud": -27.389603,
+        "longitud": -57.288971,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/24/panchito-lopez",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 98.356,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pozo_hondo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.51849,
+          -22.4778
+        ]
+      },
+      "properties": {
+        "id": "pozo_hondo",
+        "nombre": "Pozo Hondo",
+        "rio": "Río Pilcomayo",
+        "lat_original": -22.3167,
+        "lon_original": -62.3667,
+        "codigo": "2000086067",
+        "latitud": -22.4778,
+        "longitud": -62.51849,
+        "estado_geo": "documentada",
+        "fuente": "MADES · SIAGUAPY",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/29/pozo-hondo",
+        "observacion": "Coordenadas publicadas en la ficha de la estación. Precisión de origen variable; sin comprobación topográfica.",
+        "desplazamiento_km": 23.718,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "villa_florida",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.1296,
+          -26.4036
+        ]
+      },
+      "properties": {
+        "id": "villa_florida",
+        "nombre": "Villa Florida",
+        "rio": "Río Tebicuary",
+        "lat_original": -26.9667,
+        "lon_original": -57.15,
+        "codigo": "2000086262",
+        "latitud": -26.4036,
+        "longitud": -57.1296,
+        "estado_geo": "provisional",
+        "fuente": "XXII SBRH (2017) · tabla 1",
+        "url": "https://files.abrhidro.org.br/Eventos/Trabalhos/60/PAP022295.pdf#page=3",
+        "fuente_alternativa": "MADES/SIAGUAPY (sin coordenadas)",
+        "url_alternativa": "https://siaguapy.mades.gov.py/historico-datos/30/villa-florida",
+        "observacion": "Referencia hidrométrica de 1974–1998; no se ha confirmado que coincida con el instrumento convencional actual.",
+        "desplazamiento_km": 62.424,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estacion_arirai",
+      "geometry": null,
+      "properties": {
+        "id": "estacion_arirai",
+        "nombre": "Estación Arirai",
+        "rio": "Río Negro",
+        "lat_original": -20.5,
+        "lon_original": -59.5,
+        "codigo": "2000086029",
+        "latitud": null,
+        "longitud": null,
+        "estado_geo": "pendiente",
+        "fuente": "MADES · SIAGUAPY (sin coordenadas)",
+        "url": "https://siaguapy.mades.gov.py/historico-datos/31/rio-negro-arirai",
+        "observacion": "La ficha no publica coordenadas. El punto anterior no se utiliza para evitar una ubicación engañosa; se mantiene la serie hidrométrica.",
+        "desplazamiento_km": null,
+        "fecha_revision": "2026-12-14",
+        "crs_salida": "EPSG:4326 (coordenadas geográficas; datum de origen no siempre declarado)",
+        "fuente_alternativa": null,
+        "url_alternativa": null,
+        "latitud_alternativa": null,
+        "longitud_alternativa": null,
+        "diferencia_fuentes_km": null
+      }
+    }
+  ]
+}

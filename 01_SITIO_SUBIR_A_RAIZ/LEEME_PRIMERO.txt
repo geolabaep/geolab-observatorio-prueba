@@ -1,0 +1,18 @@
+GEOlab C17 | Instalación completa en el repositorio de prueba
+
+1. Hacer una copia del repositorio de prueba actual (incluidos datos y workflows). Si existen registros nuevos desde la copia del 14/12/2026, conservar los archivos de datos más recientes y revisar compatibilidad antes de reemplazarlos.
+2. Descomprimir el ZIP en una carpeta temporal. No subir el ZIP sin extraer.
+3. Usar GitHub Desktop: File > Clone repository > geolabaep/geolab-observatorio-prueba. Seleccionar main. Repository > Show in Explorer.
+4. Copiar el CONTENIDO de la carpeta descomprimida a la carpeta clonada, sin alterar .git. Incluir .github y .nojekyll (mostrar elementos ocultos en Windows). Conservar otros archivos existentes. Verificar index.html en la raíz, inundaciones/index.html y cateura/index.html por separado.
+5. En GitHub, Settings > Pages > Build and deployment > Source > GitHub Actions. En Settings > Actions > General, comprobar que Actions esté habilitado. Los workflows declaran los permisos necesarios. Si la organización bloquea los permisos, solicitar autorización al administrador.
+6. En GitHub Desktop revisar cambios, Commit to main y Push origin. Mensaje sugerido: GEOlab C17 - Restauración integral y fuentes reales.
+7. En Actions ejecutar Publicar observatorios GEOlab; verificar build y deploy. Después ejecutar Actualizar pronósticos reales y Cateura y Actualizar datos desde DMH (operacion ambos). Revisar los resultados y errores de fuentes. El workflow de publicación se ejecuta también tras las consultas automáticas.
+8. Abrir las tres rutas y hacer Ctrl+F5. Verificar la compilación Mineral C17 en el Hidrológico.
+9. Las estadísticas requieren GA4_PROPERTY_ID (variable) y GA4_SERVICE_ACCOUNT_JSON (secret). No incluir credenciales en los archivos ni copiar las de producción sin autorización. El visor de prueba no envía tráfico a Analytics. El administrador de niveles usa un token autorizado introducido por el operador.
+
+Rutas:
+https://geolabaep.github.io/geolab-observatorio-prueba/
+https://geolabaep.github.io/geolab-observatorio-prueba/inundaciones/
+https://geolabaep.github.io/geolab-observatorio-prueba/cateura/
+
+No reemplazar todavía el repositorio de producción.

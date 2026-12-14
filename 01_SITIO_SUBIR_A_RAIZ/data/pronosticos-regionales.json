@@ -1,0 +1,26 @@
+{
+  "checkedAt": null,
+  "dmh": {
+    "status": "unavailable",
+    "points": [],
+    "source": "https://www.meteorologia.gov.py/publish/pronostico-hidrologico-14-de-diciembre-de-2026/",
+    "lastError": "La tabla de la emisión del 14/12 no pudo verificarse."
+  },
+  "glofas": {
+    "status": "unavailable",
+    "points": [],
+    "source": "https://open-meteo.com/en/docs/flood-api"
+  },
+  "rain": {
+    "status": "unavailable",
+    "points": [],
+    "source": "https://open-meteo.com/en/docs"
+  },
+  "ina": {
+    "status": "available",
+    "issued": "2026-12-14",
+    "source": "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
+    "summary": "El informe prevé continuidad del ascenso en el tramo inferior del río Paraguay durante los próximos siete días. Puerto Pilcomayo registró 6,86 m, por encima de sus umbrales locales. No es una proyección de altura para Asunción.",
+    "points": []
+  }
+}

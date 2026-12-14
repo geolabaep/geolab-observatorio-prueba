@@ -1,0 +1,30 @@
+GEOLAB C17 - INSTALACION DESDE EL NAVEGADOR
+
+Repositorio de prueba: https://github.com/geolabaep/geolab-observatorio-prueba
+No subir este ZIP ni las carpetas 01, 02 y 03 como tales.
+
+1. Abrir https://github.com/geolabaep/geolab-observatorio-prueba/upload/main
+   Entrar en 01_SITIO_SUBIR_A_RAIZ, seleccionar sus contenidos y arrastrarlos a GitHub.
+   Revisar index.html, /inundaciones/index.html y /cateura/index.html.
+   El sitio incluye 56 archivos. Si ya se publicaron datos mas recientes, no reemplazar los datos correspondientes con versiones anteriores.
+   Confirmar el commit en main.
+
+2. Abrir https://github.com/geolabaep/geolab-observatorio-prueba/new/main
+   Escribir .github/workflows/publicar-pages.yml como nombre del archivo.
+   Abrir 02_AUTOMATIZACIONES_SUBIR_A_WORKFLOWS/publicar-pages.yml con Bloc de notas, copiar su contenido y pegarlo en GitHub. Confirmar el commit.
+
+3. Abrir https://github.com/geolabaep/geolab-observatorio-prueba/upload/main/.github/workflows
+   Subir los otros tres archivos YML de 02_AUTOMATIZACIONES_SUBIR_A_WORKFLOWS. Confirmar el commit.
+
+4. En Settings > Pages, seleccionar GitHub Actions como Source.
+   https://github.com/geolabaep/geolab-observatorio-prueba/settings/pages
+   En Actions, ejecutar Publicar observatorios GEOlab y luego Actualizar datos desde DMH y Actualizar pronosticos reales y Cateura.
+   Estadisticas: configurar las credenciales GA4 antes de ejecutar Actualizar visualizaciones.
+
+5. Verificar los tres visores y los resultados de Actions.
+   https://geolabaep.github.io/geolab-observatorio-prueba/
+   https://geolabaep.github.io/geolab-observatorio-prueba/inundaciones/
+   https://geolabaep.github.io/geolab-observatorio-prueba/cateura/
+
+03_OPCIONALES_NO_SUBIR_COMO_CARPETA: conserva los archivos originales .gitignore y .nojekyll con nombres visibles. No es necesario subirlos para el despliegue por Actions; publicar-pages.yml crea .nojekyll en el sitio generado. Si se desean en el repositorio, crearlos individualmente con el editor web, con sus nombres originales.
+No se modificaron los datos, coordenadas ni el codigo de los tres visores. Los pronosticos externos siguen pendientes de una ejecucion real de las automatizaciones.

@@ -199,3 +199,11 @@ body.mineral-v2.mineral-hydro #app>main>#screen-monitor.active{height:100%!impor
 .mineral-hydro #screen-ops{overflow:auto!important}.mineral-hydro #screen-ops>.workspace{flex:0 0 auto!important;overflow:visible!important;min-width:0}
 .mineral-hydro #screen-ops .mineral-analysis-bar{position:sticky;top:0;z-index:4}
 @container (max-width:240px){#hydro-alerts .ha-counts{grid-template-columns:1fr}#hydro-alerts h2{font-size:16px}}
+
+/* Un único contenedor de scroll por panel, con cabecera fija fuera del scroll. */
+body.mineral-v2.mineral-hydro #app>main.mineral-split>:is(#screen-ops,#screen-alerts).active{overflow:hidden!important;min-height:0!important;max-height:100%;}
+body.mineral-v2.mineral-hydro #app>main.mineral-split>:is(#screen-ops,#screen-alerts).active>.workspace{display:block!important;flex:1 1 0!important;height:0!important;min-height:0!important;max-height:none!important;overflow:auto!important;overscroll-behavior:contain;scrollbar-gutter:stable;}
+#screen-ops .river-table-wrap{max-width:100%;overflow-x:auto!important;overflow-y:hidden!important;}
+#screen-alerts #hydro-alerts{margin:0;}
+.mineral-alert-button[aria-pressed=true]{background:var(--mineral-accent)!important;color:#302d37!important}
+@media(max-width:850px){body.mineral-v2.mineral-hydro #app>main.mineral-split>:is(#screen-ops,#screen-alerts).active{height:65dvh!important;max-height:75dvh!important;min-height:0!important;flex:0 0 auto!important;} }

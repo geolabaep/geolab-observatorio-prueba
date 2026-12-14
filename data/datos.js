@@ -37533,7 +37533,7 @@ const DMH_AUTO_SEEDS = [
       },
       puerto_murtinho: {
         nivel: 6.31,
-        variacion: 3.14,
+        variacion: 0.14,
         fecha: "2026-12-13",
         minimo: {
           nivel: 0.53,
@@ -37770,9 +37770,9 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       },
       cde: {
-        nivel: 24.14,
-        variacion: 0.77,
-        fecha: "2026-12-12",
+        nivel: 25.86,
+        variacion: 1.72,
+        fecha: "2026-12-13",
         minimo: {
           nivel: 2.71,
           fecha: "2021-07-05"

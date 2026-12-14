@@ -1,27 +1,25 @@
 {
-  "actualizadoEn": "2026-12-14T10:44:44.069Z",
+  "actualizadoEn": "2026-12-14T22:44:59.078Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
   "desde": "2026-06-06",
   "hasta": "2026-12-14",
   "modo": "ampliado",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 5,
-  "total": 557,
-  "pendientes": 310,
+  "agregados": 3,
+  "total": 560,
+  "pendientes": 279,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
       "paginas": 13,
       "completo": true,
       "registrosConsultados": 195,
-      "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "recuperados": 1,
+      "faltantesAntes": 3,
+      "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-06-09",
-        "2026-12-12",
-        "2026-12-13",
         "2026-12-14"
       ]
     },
@@ -30,14 +28,12 @@
       "paginas": 13,
       "completo": true,
       "registrosConsultados": 195,
-      "recuperados": 0,
-      "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "recuperados": 1,
+      "faltantesAntes": 4,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-06-09",
         "2026-09-09",
-        "2026-12-12",
-        "2026-12-13",
         "2026-12-14"
       ]
     },
@@ -46,51 +42,43 @@
       "paginas": 13,
       "completo": true,
       "registrosConsultados": 195,
-      "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "recuperados": 1,
+      "faltantesAntes": 3,
+      "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-06-09",
-        "2026-12-12",
-        "2026-12-13",
         "2026-12-14"
       ]
     },
     "isla_margarita": {
       "codigo": "2000086009",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "fuerte_olimpo": {
       "codigo": "2000086010",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "bahia_negra": {
       "codigo": "2000086033",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "vallemi": {
       "codigo": "2000086088",
@@ -98,27 +86,24 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesAntes": 4,
+      "faltantesDespues": 4,
       "fechasPendientes": [
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25",
-        "2026-12-14"
+        "2026-11-25"
       ]
     },
     "concepcion": {
       "codigo": "2000086134",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "rosario": {
       "codigo": "2000086183",
@@ -187,24 +172,21 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-09",
-        "2026-12-14"
+        "2026-12-09"
       ]
     },
     "asuncion": {
       "codigo": "2000086218",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "ita_enramada": {
       "codigo": "2000086219",
@@ -212,11 +194,10 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-12",
-        "2026-12-14"
+        "2026-12-12"
       ]
     },
     "humaita": {
@@ -225,13 +206,12 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesAntes": 3,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-06-10",
         "2026-06-16",
-        "2026-07-17",
-        "2026-12-14"
+        "2026-07-17"
       ]
     },
     "alberdi": {
@@ -240,24 +220,21 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-06-09",
-        "2026-12-14"
+        "2026-06-09"
       ]
     },
     "pilar": {
       "codigo": "2000086255",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "puerto_tigre": {
       "codigo": "2000086209",
@@ -265,12 +242,11 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 3,
-      "faltantesDespues": 3,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-06-09",
-        "2026-12-09",
-        "2026-12-14"
+        "2026-12-09"
       ]
     },
     "salto_guaira": {
@@ -279,11 +255,10 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-06-09",
-        "2026-12-14"
+        "2026-06-09"
       ]
     },
     "cde": {
@@ -291,9 +266,9 @@
       "paginas": 13,
       "completo": true,
       "registrosConsultados": 195,
-      "recuperados": 3,
-      "faltantesAntes": 13,
-      "faltantesDespues": 10,
+      "recuperados": 0,
+      "faltantesAntes": 9,
+      "faltantesDespues": 9,
       "fechasPendientes": [
         "2026-06-09",
         "2026-08-06",
@@ -303,33 +278,28 @@
         "2026-11-21",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-13",
         "2026-12-14"
       ]
     },
     "cerrito": {
       "codigo": "2000086253",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "ita_piru": {
       "codigo": "2000086257",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "paso_patria": {
       "codigo": "2000086258",
@@ -337,73 +307,62 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 3,
-      "faltantesDespues": 3,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-08-26",
-        "2026-09-18",
-        "2026-12-14"
+        "2026-09-18"
       ]
     },
     "ayolas": {
       "codigo": "2000086261",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "panchito_lopez": {
       "codigo": "2000086263",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "coratei": {
       "codigo": "2000086264",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "ita_cora": {
       "codigo": "2000086288",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "san_cosme": {
       "codigo": "2000086295",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "encarnacion": {
       "codigo": "2000086297",
@@ -411,13 +370,12 @@
       "completo": true,
       "registrosConsultados": 195,
       "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesAntes": 3,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-04",
         "2026-12-06",
-        "2026-12-07",
-        "2026-12-14"
+        "2026-12-07"
       ]
     },
     "pozo_hondo": {
@@ -425,9 +383,9 @@
       "paginas": 12,
       "completo": true,
       "registrosConsultados": 180,
-      "recuperados": 1,
-      "faltantesAntes": 16,
-      "faltantesDespues": 15,
+      "recuperados": 0,
+      "faltantesAntes": 14,
+      "faltantesDespues": 14,
       "fechasPendientes": [
         "2026-07-19",
         "2026-08-06",
@@ -442,8 +400,7 @@
         "2026-10-19",
         "2026-11-13",
         "2026-12-03",
-        "2026-12-09",
-        "2026-12-14"
+        "2026-12-09"
       ]
     },
     "villa_florida": {
@@ -651,15 +608,13 @@
     },
     "estacion_arirai": {
       "codigo": "2000086029",
-      "paginas": 13,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 195,
-      "recuperados": 1,
-      "faltantesAntes": 2,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-14"
-      ]
+      "registrosConsultados": 0,
+      "recuperados": 0,
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     }
   },
   "errores": []

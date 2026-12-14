@@ -3330,10 +3330,28 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086067&page=1"
   },
   {
+    "id": "caceres",
+    "fecha": "2026-12-12",
+    "nivel": 2.1,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
     "id": "cde",
     "fecha": "2026-12-12",
     "nivel": 24.14,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
+    "id": "puerto_ladario",
+    "fecha": "2026-12-12",
+    "nivel": 1.49,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082001&page=1"
+  },
+  {
+    "id": "puerto_murtinho",
+    "fecha": "2026-12-12",
+    "nivel": 6.17,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
   },
   {
     "id": "estacion_arirai",

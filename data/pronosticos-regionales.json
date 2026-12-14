@@ -19,13 +19,13 @@
         "nivel": 7.72
       }
     ],
-    "retrievedAt": "2026-12-14T23:10:31.418044+00:00"
+    "retrievedAt": "2026-12-14T23:17:20.336936+00:00"
   },
   "glofas": {
     "status": "available",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-14T23:10:31.418044+00:00",
+    "retrievedAt": "2026-12-14T23:17:20.336936+00:00",
     "points": [
       {
         "fecha": "2026-12-15",
@@ -85,7 +85,7 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-14T23:10:31.418044+00:00",
+    "retrievedAt": "2026-12-14T23:17:20.336936+00:00",
     "points": [
       {
         "fecha": "2026-12-15",
@@ -137,10 +137,10 @@
     "status": "available",
     "issued": "2026-12-14",
     "source": "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
-    "retrievedAt": "2026-12-14T23:10:31.418044+00:00",
+    "retrievedAt": "2026-12-14T23:17:20.336936+00:00",
     "summary": "El río Paraguay se observa en franco ascenso en aguas altas en Puerto Pilcomayo y en aguas medias altas en Formosa , en sintonía con el tránsito de onda de crecida en curso , por efecto de las lluvias abundantes registradas en el tramo medio e inferior desde mediados de noviembre. Actualmente, en Puerto Pilcomayo se observa excedencia de los niveles de Alerta y Evacuación . Durante los próximos 7 días se espera que continúe en ascenso , hacia aguas altas en las secciones inferiores , puesto las últimas lluvias registradas y la posibilidad de nuevos núcleos abundantes sobre la margen oriental frente a una condición antecedente de muy bajo défi",
     "points": []
   },
-  "checkedAt": "2026-12-14T23:10:31.418044+00:00",
+  "checkedAt": "2026-12-14T23:17:20.336936+00:00",
   "errors": {}
 }

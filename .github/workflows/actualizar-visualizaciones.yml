@@ -13,6 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -28,4 +31,17 @@ jobs:
           git config user.email 'geolab.aep@gmail.com'
           git add data/visualizaciones.json
           git commit -m 'Actualizar visualizaciones'
-          git push
+          # Conservar cambios remotos; nunca forzar la escritura.
+          for intento in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo 'Conflicto real de archivos. No se sobrescribieron datos remotos.'
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          echo 'No se pudo guardar después de tres intentos.'
+          exit 1

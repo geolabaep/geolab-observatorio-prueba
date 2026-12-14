@@ -1,0 +1,12 @@
+{
+  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/INFORME_FINAL_IV_FORO_HIDROCLIMATICO_LUQUE2026-1.pdf#page=4",
+  "issued": "2026-12-11",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2027-02-28",
+  "station": "2000086218",
+  "min": 7.8,
+  "max": 8.2,
+  "unit": "m",
+  "kind": "Rango de máximos pronosticados para el trimestre",
+  "method": "Evento de 2015 considerado hidrológicamente semejante; sin fechas diarias de máximo."
+}

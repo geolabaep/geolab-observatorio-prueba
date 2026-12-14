@@ -1,0 +1,23 @@
+{
+  "status": "verified",
+  "station": "2000086218",
+  "issued": "2026-12-14",
+  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_14dic2026.pdf",
+  "uncertainty": 0.2,
+  "baseline": {
+    "fecha": "2026-12-14",
+    "nivel": 6.82
+  },
+  "points": [
+    {
+      "fecha": "2026-12-21",
+      "nivel": 7.17
+    },
+    {
+      "fecha": "2026-12-28",
+      "nivel": 7.72
+    }
+  ],
+  "retrievedAt": "2026-12-14T22:00:00-03:00",
+  "verification": "Tabla oficial, página 3; verificación visual."
+}

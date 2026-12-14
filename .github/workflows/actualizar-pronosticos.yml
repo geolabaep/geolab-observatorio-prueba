@@ -1,0 +1,36 @@
+name: Actualizar pronósticos reales y Cateura
+on:
+  schedule:
+    - cron: '40 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: actualizar-dmh
+  cancel-in-progress: false
+jobs:
+  pronosticos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Probar extracción y vigencia
+        run: python automation/test-pronosticos.py
+      - name: Consultar fuentes independientes
+        id: fetch
+        continue-on-error: true
+        run: python automation/pronosticos.py
+      - name: Guardar resultados y estado de fuentes
+        run: |
+          git add data/pronosticos-regionales.json inundaciones/pronostico-asuncion.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'GEOlab Bot'
+          git config user.email 'geolab.aep@gmail.com'
+          git commit -m 'Actualizar pronósticos y estado de fuentes'
+          git push
+      - name: Informar fuentes no disponibles
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1

@@ -1,0 +1,31 @@
+name: Actualizar visualizaciones
+on:
+  schedule:
+    - cron: '25 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: actualizar-dmh
+  cancel-in-progress: false
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Consultar GA4
+        env:
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+          GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+        run: node automation/analytics-sync.js
+      - name: Publicar totales
+        run: |
+          git diff --quiet -- data/visualizaciones.json && exit 0
+          git config user.name 'GEOlab Bot'
+          git config user.email 'geolab.aep@gmail.com'
+          git add data/visualizaciones.json
+          git commit -m 'Actualizar visualizaciones'
+          git push

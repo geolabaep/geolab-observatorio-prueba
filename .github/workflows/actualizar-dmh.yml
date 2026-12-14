@@ -1,0 +1,79 @@
+
+name: Actualizar datos desde DMH
+
+on:
+  schedule:
+    - cron: '0 12 * * *'
+    - cron: '0 13,14,15 * * *'
+  workflow_dispatch:
+    inputs:
+      operacion:
+        description: Operación solicitada
+        type: choice
+        options:
+          - ambos
+          - niveles
+          - historial
+        default: ambos
+      historial_completo:
+        description: Revisar desde el inicio de la serie
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-dmh
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Consultar, validar y actualizar
+        id: sync
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.operacion != 'historial' }}
+        continue-on-error: true
+        run: node automation/dmh-sync.js
+
+      - name: Recuperar historial oficial
+        id: backfill
+        if: ${{ (github.event_name == 'workflow_dispatch' && inputs.operacion != 'niveles') || github.event.schedule == '0 12 * * *' }}
+        continue-on-error: true
+        run: node automation/dmh-backfill.js ${{ inputs.historial_completo && '--full' || '' }}
+
+      - name: Probar datos y sintaxis
+        run: |
+          node automation/test-dmh.js
+          node automation/test-history.js
+          node --check data/datos.js
+          node -e "const h=require('./data/historico-dmh.json'); if(!Array.isArray(h.boletines)) process.exit(1)"
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+
+      - name: Guardar historial y actualizar visor
+        run: |
+          if git diff --quiet -- data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html; then
+            echo "DMH todavía no publicó cambios."
+            exit 0
+          fi
+
+          git config user.name "GEOlab Bot Hidrológico"
+          git config user.email "geolab.aep@gmail.com"
+
+          git add data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html
+          git commit -m "Guardar boletín DMH y actualizar visor"
+          git push
+
+      - name: Informar incidencias de consulta
+        if: ${{ always() && (steps.sync.outcome == 'failure' || steps.backfill.outcome == 'failure') }}
+        run: |
+          echo 'Una consulta falló; revisar los registros.'
+          exit 1

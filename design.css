@@ -1,0 +1,136 @@
+/* GEOlab Mineral · capa visual reversible, prototipo */
+:root{--bg:#25232b;--panel:#302d37;--line:#49454f;--text:#eeeae5;--muted:#bcb6c2;--blue:#86764a;--mineral-accent:#e0d08a;--shadow:none;color-scheme:dark}
+body{background:var(--bg)!important;color:var(--text)!important;font-family:Inter,system-ui,sans-serif!important}
+body.mineral-light{--bg:#e9e6df;--panel:#f8f6f0;--line:#d3cfc7;--text:#343139;--muted:#625e66;--mineral-accent:#77632e;color-scheme:light}
+header,.panel,.sidebar,.workspace,.map-legend,.basemap-picker,.app-footer,.header-meta,.header-info-card,.header-views-card,.map-filter-box,.side-head,.station-list,.river-section,.leaflet-control-layers,.consult-calendar,.popup-mini-trend{background:var(--panel)!important;color:var(--text)!important;border-color:var(--line)!important;box-shadow:none!important;backdrop-filter:none!important}
+button,select,input:not([type=range]):not([type=checkbox]):not([type=radio]),.tab,.map-filter-btn{border-radius:4px!important;border-color:var(--line)!important;font-family:inherit!important}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--mineral-accent)!important;outline-offset:2px}
+.tab.active,.map-filter-btn.active,.mineral-button[aria-pressed=true]{background:var(--mineral-accent)!important;color:#302b24!important;border-color:var(--mineral-accent)!important}
+.mineral-light .tab.active,.mineral-light .map-filter-btn.active,.mineral-light .mineral-button[aria-pressed=true]{color:#fff!important}
+.panel,.map-filter-box,.metric,.header-info-card,.header-views-card,.station-row,.map-legend,.basemap-picker,.consult-calendar,.popup-card{border-radius:4px!important;box-shadow:none!important}
+.mineral-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--panel)!important;color:var(--text)!important;border:1px solid var(--line)!important;padding:8px 11px;cursor:pointer;min-height:36px;font-size:12px!important;white-space:nowrap}
+.mineral-tools{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.mineral-note{color:var(--muted);font-size:10px;letter-spacing:.035em;line-height:1.4}
+.mineral-meta[hidden]{display:none!important}
+body.mineral-hydro header{padding:9px 14px 7px!important}
+body.mineral-hydro .top{display:flex!important;gap:12px!important;align-items:center!important;flex-wrap:wrap!important}
+body.mineral-hydro .brand{display:flex!important;flex:1 1 420px!important;gap:12px!important;min-width:0}
+body.mineral-hydro .logos{flex-direction:row!important;gap:8px!important;width:auto!important;flex-shrink:0!important}
+body.mineral-hydro .logos .logo-box{width:auto!important;height:36px!important;padding:0!important}
+body.mineral-hydro .logos img{max-width:105px!important;max-height:33px!important;height:auto!important;width:auto!important;object-fit:contain}
+body.mineral-hydro .brand-text h1{font:600 19px/1.2 Inter,system-ui,sans-serif!important;margin:0!important;max-width:none!important;text-wrap:balance}
+body.mineral-hydro .brand-text p{font-size:10px!important;margin:3px 0!important;line-height:1.3!important}
+body.mineral-hydro .header-meta{width:100%!important;max-width:none!important;flex:1 1 100%!important;display:flex!important;gap:8px!important;flex-wrap:wrap!important}
+body.mineral-hydro .header-meta[hidden]{display:none!important}
+body.mineral-hydro .tabs{display:flex!important;flex-wrap:wrap!important;gap:4px!important;margin:8px 0 0!important;padding:0!important;align-items:center!important}
+body.mineral-hydro .tabs>.tab,body.mineral-hydro .tabs>a{width:auto!important;min-height:34px!important;padding:7px 12px!important;font-size:11px!important;font-weight:600!important;border-radius:3px!important}
+body.mineral-hydro .tabs>.tab:not(.active){background:transparent!important;color:var(--text)!important}
+body.mineral-hydro .app-footer{background:var(--bg)!important}
+body.mineral-hydro .map-legend{font-size:11px!important;min-width:175px!important;padding:9px!important}
+body.mineral-hydro .leaflet-popup-close-button{display:flex!important;align-items:center;justify-content:center;z-index:9999!important;width:32px!important;height:32px!important;top:5px!important;right:5px!important;border:1px solid #ccc!important;border-radius:50%!important;background:#fff!important;color:#29262d!important;font-size:23px!important;line-height:1!important}
+body.mineral-hydro .popup-top{padding-right:39px!important}
+body.mineral-hydro .popup-clean .popup-mini-trend{background:#302d37!important;color:#eeeae5!important}
+body.mineral-hydro .popup-clean .popup-mini-trend svg text{fill:#e6e0e7!important}
+body.mineral-hydro .popup-clean .popup-mini-trend-head,body.mineral-hydro .popup-clean .popup-mini-trend-head span,body.mineral-hydro .popup-clean .popup-mini-trend-head b{color:#eeeae5!important}
+.mineral-light .logo-box img,.mineral-light .institutional img{filter:drop-shadow(0 0 1px #444)!important}
+.mineral-light .station-name,.mineral-light .station-value,.mineral-light .rio-title,.mineral-light .sectionTitle,.mineral-light .map-legend-title,.mineral-light .map-filter-title,.mineral-light .legend,.mineral-light h1,.mineral-light h2,.mineral-light h3,.mineral-light label{color:var(--text)!important}
+.mineral-light .station-meta,.mineral-light .small,.mineral-light small,.mineral-light .sub,.mineral-light .notice{color:var(--muted)!important}
+.mineral-light select,.mineral-light input:not([type=range]):not([type=checkbox]):not([type=radio]),.mineral-light button:not(.active){background:var(--panel);color:var(--text);border-color:var(--line)}
+@media(min-width:851px){
+ body.mineral-hydro #app{height:100dvh!important;grid-template-rows:auto minmax(0,1fr) auto!important;display:grid!important}
+ body.mineral-hydro main{min-height:0!important;overflow:hidden!important}
+ body.mineral-hydro #screen-monitor.active{height:100%!important;grid-template-columns: minmax(0,1fr) 300px!important;grid-template-rows:minmax(0,1fr)!important}
+ body.mineral-hydro #map{height:100%!important;min-height:0!important;max-height:none!important}
+ body.mineral-hydro #sidebar-monitor{overflow:auto!important;min-height:0!important}
+ body.mineral-hydro.mineral-collapsed #screen-monitor.active{grid-template-columns:minmax(0,1fr)!important}
+ body.mineral-hydro.mineral-collapsed #sidebar-monitor{display:none!important}
+ body.mineral-flood .workspace{grid-template-columns:minmax(0,1fr) 310px!important;gap:5px!important;padding:5px!important}
+ body.mineral-flood .mapstage{border-radius:4px!important}
+ body.mineral-flood.mineral-collapsed .workspace{grid-template-columns:minmax(0,1fr)!important}
+ body.mineral-flood.mineral-collapsed #mobile-flood-tools{display:none!important}
+}
+body.mineral-flood .mapstage header{padding:10px 12px!important;border-radius:4px!important;box-shadow:none!important}
+body.mineral-flood .mapstage header h2{font:600 17px/1.25 Inter,system-ui,sans-serif!important;margin:6px 0!important}
+body.mineral-flood .timeline{padding:10px 12px!important}
+body.mineral-flood .actions>button{border-radius:4px!important;box-shadow:none!important}
+body.mineral-flood .legend{border-radius:4px!important}
+@media(max-width:850px){
+ body.mineral-hydro .brand{flex:1 1 100%!important;align-items:center!important}
+ body.mineral-hydro .brand-text h1{font-size:16px!important}
+ body.mineral-hydro .logos img{max-width:65px!important;max-height:28px!important}
+ body.mineral-hydro .tabs{gap:3px!important}
+ body.mineral-hydro .tabs>.tab,body.mineral-hydro .tabs>a{min-height:40px!important;padding:7px!important;white-space:normal!important}
+ body.mineral-hydro #map{height:60dvh!important;max-height:none!important;min-height:320px!important}
+ body.mineral-hydro.mineral-collapsed #sidebar-monitor,body.mineral-flood.mineral-collapsed #mobile-flood-tools{display:none!important}
+ body.mineral-flood .mapstage #map{height:58dvh!important;max-height:none!important}
+ .mineral-button{min-height:40px}
+}
+/* V2: reorganización física de los nodos existentes; no se duplican controles. */
+.mineral-v2 .mineral-rail{display:flex;flex-direction:column;align-items:center;gap:8px;padding:9px 4px;background:var(--bg);border-right:1px solid var(--line);min-width:0;z-index:1100}
+.mineral-v2 .mineral-railbtn,.mineral-v2 .mineral-menu summary{display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:6px!important;color:var(--text)!important;background:transparent!important;border:1px solid transparent!important;border-radius:3px!important;cursor:pointer;list-style:none}
+.mineral-v2 .mineral-railbtn:hover,.mineral-v2 .mineral-menu summary:hover{border-color:var(--mineral-accent)!important}
+.mineral-v2 .mineral-railbtn[aria-pressed=true]{background:var(--mineral-accent)!important;color:#302b24!important}
+.mineral-v2 .rail-spacer{flex:1}
+.mineral-v2 .mineral-menu{position:relative;z-index:2500}
+.mineral-v2 .mineral-menu summary::-webkit-details-marker{display:none}
+.mineral-v2 .mineral-menu-items{position:absolute;right:0;top:40px;width:235px;background:var(--panel);border:1px solid var(--line);box-shadow:0 8px 24px #0004;padding:6px}
+.mineral-v2 .mineral-menu-items a{display:block;padding:12px;text-decoration:none;color:var(--text);font-size:12px}
+.mineral-v2 .mineral-menu-items a:hover{background:var(--bg)}
+.mineral-v2 .mineral-switch,.mineral-v2 .mineral-tools>a{font-size:12px!important;color:var(--text)!important;padding:8px 10px!important;border:1px solid var(--line);text-decoration:none;white-space:nowrap;border-radius:3px}
+.mineral-v2 .mineral-tools{flex-wrap:nowrap!important;margin-left:auto}
+.mineral-v2 .mineral-info-flyout{position:absolute!important;right:12px;top:100%;width:min(410px,90vw)!important;max-width:410px!important;z-index:2500;padding:12px;border:1px solid var(--line);box-shadow:0 8px 24px #0004!important}
+.mineral-v2 .mineral-info-flyout[hidden]{display:none!important}
+.mineral-v2 #app>header{position:relative;z-index:1200;grid-area:head;padding:7px 12px!important}
+.mineral-v2 .brand-text p{display:none!important}
+.mineral-v2 .brand{flex:1 1 auto!important}
+.mineral-v2 #app>.mineral-rail{grid-area:rail}
+.mineral-v2 #app>main{grid-area:content;padding:0!important;min-width:0}
+.mineral-v2 #app>.app-footer{grid-area:foot;position:static!important;padding:4px 8px!important;font-size:10px!important}
+.mineral-v2 .mineral-rail .tabs{display:flex!important;flex-direction:column;align-items:center;gap:7px!important;margin:0!important;padding:0!important;overflow:visible!important;width:100%}
+.mineral-v2 .mineral-rail .tabs>.tab{display:flex!important;align-items:center;justify-content:center;width:36px!important;height:36px!important;min-height:36px!important;padding:6px!important;border:0!important}
+.mineral-v2 .mineral-rail .tab span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.mineral-v2 .mobile-hydro-nav,.mineral-v2 .mobile-hydro-back,.mineral-v2 .mobile-flood-nav,.mineral-v2 .mobile-flood-back{display:none!important}
+.mineral-v2 #sidebar-monitor{grid-area:side;border-right:1px solid var(--line);border-left:0!important;min-width:0}
+.mineral-v2.mineral-hydro #map{grid-area:map}
+.mineral-v2.mineral-collapsed #sidebar-monitor,.mineral-v2.mineral-collapsed #mobile-flood-tools{display:none!important}
+.mineral-v2 .mineral-flood-head{position:relative!important;inset:auto!important;display:flex;align-items:center;gap:12px;padding:8px 14px!important;border-radius:0!important;max-width:none!important;margin:0!important;z-index:1200}
+.mineral-v2 .mineral-flood-head .institutional{display:flex;align-items:center;gap:8px;width:auto!important;margin:0!important}
+.mineral-v2 .mineral-flood-head .institutional img{max-width:100px!important;max-height:35px!important;width:auto!important;height:auto!important;object-fit:contain}
+.mineral-v2 .mineral-flood-title{min-width:0;flex:1}
+.mineral-v2 .mineral-flood-title h2{font-size:17px!important;margin:0!important}
+.mineral-v2 .mineral-flood-title small{font-size:10px!important;margin-right:8px}
+.mineral-v2 .mineral-flood-head .mineral-tools{margin:0}
+.mineral-v2 .mineral-legend-toggle{font-weight:600;background:transparent!important;color:var(--text)!important;border:0!important;padding:2px!important;width:100%;text-align:left}
+.mineral-v2 .mineral-legend-closed>*:not(.mineral-legend-toggle){display:none!important}
+.mineral-v2 #mobile-flood-timeline{grid-area:time;position:relative!important;inset:auto!important;margin:0!important;min-width:0;border-radius:0!important}
+.mineral-v2 #mobile-flood-tools{grid-area:side;position:relative!important;inset:auto!important;margin:0!important;min-width:0;width:auto!important;max-width:none!important;overflow:auto!important;border-radius:0!important}
+.mineral-v2 .mapstage{grid-area:map;border-radius:0!important;min-width:0}
+.mineral-v2 .workspace>.mineral-rail{grid-area:rail}
+.mineral-v2.mineral-time-hidden #mobile-flood-timeline{display:none!important}
+@media(min-width:851px){
+ body.mineral-v2.mineral-hydro #app{display:grid!important;grid-template-areas:'head head' 'rail content' 'foot foot';grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto!important;height:100dvh!important}
+ body.mineral-v2.mineral-hydro #screen-monitor.active{grid-template-areas:'side map';grid-template-columns:285px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}
+ body.mineral-v2.mineral-hydro.mineral-collapsed #screen-monitor.active{grid-template-areas:'map';grid-template-columns:minmax(0,1fr)!important}
+ body.mineral-v2.mineral-flood{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+ body.mineral-v2.mineral-flood .workspace{height:100%!important;min-height:0!important;grid-template-areas:'rail side map' 'rail side time';grid-template-columns:48px 300px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;padding:0!important;gap:0!important}
+ body.mineral-v2.mineral-flood.mineral-collapsed .workspace{grid-template-areas:'rail map' 'rail time';grid-template-columns:48px minmax(0,1fr)!important}
+ body.mineral-v2.mineral-flood.mineral-time-hidden .workspace{grid-template-areas:'rail side map' 'rail side map';grid-template-rows:minmax(0,1fr) 0!important}
+ body.mineral-v2.mineral-flood.mineral-time-hidden.mineral-collapsed .workspace{grid-template-areas:'rail map' 'rail map'}
+}
+@media(max-width:850px){
+ .mineral-v2 .mineral-rail{flex-direction:row;justify-content:flex-start;padding:4px 8px;border-bottom:1px solid var(--line)}
+ .mineral-v2 .mineral-rail .tabs{flex-direction:row;width:auto}
+ .mineral-v2 .mineral-tools{gap:3px!important}
+ .mineral-v2 .mineral-note{display:none}
+ body.mineral-v2.mineral-hydro .brand{flex:1 1 auto!important}
+ body.mineral-v2.mineral-hydro .brand-text h1{font-size:14px!important}
+ body.mineral-v2.mineral-hydro .top{gap:5px!important}
+ body.mineral-v2.mineral-hydro #screen-monitor.active{grid-template-areas:'map' 'key' 'side';grid-template-rows:auto auto auto!important}
+ .mineral-v2 .mobile-hydro-key{grid-area:key}
+ body.mineral-v2.mineral-flood .workspace{grid-template-areas:'rail' 'map' 'time' 'side';grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto auto auto!important;padding:0!important;gap:0!important}
+ body.mineral-v2.mineral-flood.mineral-collapsed .workspace{grid-template-columns:minmax(0,1fr)!important}
+ .mineral-v2 .mapstage{grid-template-areas:'map' 'legend'!important;grid-template-rows:auto auto!important}
+ .mineral-v2 .mineral-flood-head{flex-wrap:wrap;gap:6px;padding:8px!important}
+ .mineral-v2 .mineral-flood-head .institutional img{max-width:58px!important;max-height:28px!important}
+ .mineral-v2 .mineral-flood-title h2{font-size:14px!important}
+}

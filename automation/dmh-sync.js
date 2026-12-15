@@ -92,6 +92,7 @@ function upsertHistory(history,bulletin){
   if(index>=0){
     const storedCount=Object.keys(history.boletines[index].estaciones||{}).length;
     const incomingCount=Object.keys(bulletin.estaciones||{}).length;
+    for(const id of Object.keys(history.boletines[index].estaciones))if(!Object.hasOwn(bulletin.estaciones,id))throw new Error(`Protección del historial: ${bulletin.fecha} bajaría o perdería la estación ${id}.`);
     if(incomingCount<storedCount)throw new Error(`Protección del historial: ${bulletin.fecha} bajaría de ${storedCount} a ${incomingCount} estaciones.`);
   }
   if(index>=0)history.boletines[index]=bulletin;else history.boletines.push(bulletin);
@@ -151,7 +152,7 @@ async function main(){
   if(historyChanged)writeAtomic(historyFile,historyText);
   if(dataChanged)writeAtomic(dataFile,renderedData);
   let indexChanged=false;
-  if((historyChanged||dataChanged)&&fs.existsSync(indexFile)){
+  if(!process.argv.includes('--no-index')&&(historyChanged||dataChanged)&&fs.existsSync(indexFile)){
     const originalIndex=fs.readFileSync(indexFile,'utf8'),updatedIndex=updateIndexCacheKey(originalIndex,bulletin.fecha);
     indexChanged=updatedIndex!==originalIndex;if(indexChanged)writeAtomic(indexFile,updatedIndex);
   }

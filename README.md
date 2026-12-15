@@ -1,17 +1,21 @@
-# GEOlab | Observatorios integrados · C17
-Entorno de prueba de la Agencia Espacial del Paraguay. Versión institucional 1.0.0.
+# GEOlab | Observatorios de la Agencia Espacial del Paraguay
 
-## Rutas independientes
-- `index.html`: Observatorio Hidrológico, C17, basado en C16 y georreferenciación C14.
-- `inundaciones/index.html`: Observatorio de Inundaciones, nivel, cota y pronósticos.
-- `cateura/index.html`: seguimiento de referencias hidrológicas, lluvia y evaluación de resguardo interno con mediciones de campo.
+Edición integral pública, versión 1.0.0. Monitoreo hidrométrico del Paraguay, estimación topográfica de inundaciones y seguimiento de las condiciones hidrológicas y meteorológicas del entorno de Cateura.
 
-## Datos y automatización
-Se preservan las series originales y recuperadas. La capa geográfica C14 conserva 31 registros: 24 ubicaciones documentadas, tres provisionales y cuatro sin geometría. La capa no se modifica al consultar boletines. Los niveles de Asunción y la cota provisional no constituyen una medición de las piletas de Cateura.
+- [Observatorio Hidrológico](https://geolabaep.github.io/geolab-observatorio/)
+- [Observatorio de Inundaciones](https://geolabaep.github.io/geolab-observatorio/inundaciones/)
+- [Monitoreo de Cateura](https://geolabaep.github.io/geolab-observatorio/cateura/)
 
-Los workflows consultan DMH, recuperación histórica, estadísticas (requieren configuración GA4), y las fuentes regionales de pronóstico. El nuevo workflow consulta fuentes cada seis horas y publica disponibilidad, fechas y errores. Solo una tabla verificable de alturas de Asunción se utiliza para escenarios de inundación. El caudal GloFAS se mantiene en m³/s, la lluvia en mm y la perspectiva INA en su propio contexto; no se generan alturas ficticias ni se interpolan fechas no publicadas. El filtro de divergencia de 0,20 m cuando no hay incertidumbre publicada es una regla experimental de control, no un umbral oficial. El escenario trimestral del IV Foro Hidroclimático se mantiene separado de los pronósticos diarios. Las referencias históricas de Cateura (+63 y +65) requieren confirmar datum, estado y geometría actuales antes de una evaluación de seguridad. No se puede determinar una fecha de falla o desborde sin mediciones e inspecciones.
+## Fuentes y alcance
 
-La extracción automática de fuentes externas requiere validación en GitHub Actions: el entorno local no permitió las consultas en vivo. Las pruebas locales utilizaron datos originales, sin teselas ni DEM externo, y no acreditan precisión hidráulica. No se incluyen credenciales. No usar esta compilación de prueba como alerta oficial ni reemplazar producción antes de la validación.
+Niveles y pronósticos oficiales: DMH/DINAC. Perspectivas regionales: INA. Precipitaciones previstas: Open-Meteo. GloFAS se consulta con fines de evaluación técnica; no se muestran caudales sin validación espacial. No se inventan alturas futuras ni se completan vacíos con interpolación. Las superficies inundables son estimaciones topográficas, no observaciones satelitales ni alertas oficiales. Las referencias verticales de Cateura son históricas y no certifican el estado actual de las piletas o diques.
 
-## Instalación
-Consultar `LEEME_PRIMERO.txt`. La raíz del repositorio debe contener el índice hidrológico; el índice de inundaciones nunca debe copiarse a la raíz.
+## Mantenimiento
+
+GitHub Actions conserva históricos, consulta fuentes, actualiza estadísticas GA4 y publica los tres módulos. Los workflows comparten grupo de concurrencia y reintentan guardado sin push forzado. Los secretos y variables de Analytics se configuran en GitHub, nunca en archivos públicos. El documento LEEME_PRIMERO.txt contiene el procedimiento de publicación.
+
+## Validación local
+
+`node automation/validate-repository.js`, `node automation/validate-integral.js`, `node automation/test-dmh.js`, `node automation/test-history.js`, `python automation/test-pronosticos.py`.
+
+Desarrollado por Ing. Thanya Idoyaga | GEOlab · AEP.

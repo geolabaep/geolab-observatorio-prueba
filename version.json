@@ -1,7 +1,9 @@
 {
   "version": "1.0.0",
-  "url": "https://geolabaep.github.io/geolab-observatorio/",
-  "source": "Vista_previa_Observatorio(1).html",
-  "sourceSha256": "8c4393856c4cbf5fe6a08eaf723c71d3b89d4d4739afce482f87219fc341bac1",
-  "inundaciones": "1.0.0"
+  "url": "https://geolabaep.github.io/geolab-observatorio-prueba/",
+  "source": "Entorno de prueba: estabilidad 1.0.1 a partir del ZIP oficial",
+  "inundaciones": "1.0.0",
+  "cateura": "1.0.0",
+  "build": "2026-12-15-integridad-1.0.1",
+  "stability": "1.0.1"
 }

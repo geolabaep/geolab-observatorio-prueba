@@ -1,0 +1,114 @@
+{
+  "generadoEn": "2026-12-15T16:53:20.276Z",
+  "version": "1.0.1",
+  "boletines": 142,
+  "ultimo": "2026-12-15",
+  "recuperados": 560,
+  "pendientes": 284,
+  "auditoria": "2026-12-15T14:00:46.269Z",
+  "periodo": [
+    "2026-06-06",
+    "2026-12-15"
+  ],
+  "estaciones": 31,
+  "geo": {
+    "documentada": 24,
+    "provisional": 3,
+    "pendiente": 4
+  },
+  "revisiones": 0,
+  "capturas": 1,
+  "conflicts": [
+    {
+      "id": "cde",
+      "fecha": "2026-09-16",
+      "values": [
+        {
+          "nivel": 19.29,
+          "boletin": "2026-09-16",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        },
+        {
+          "nivel": 19.09,
+          "boletin": "2026-09-17",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        }
+      ]
+    },
+    {
+      "id": "cde",
+      "fecha": "2026-10-17",
+      "values": [
+        {
+          "nivel": 32.1,
+          "boletin": "2026-10-17",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        },
+        {
+          "nivel": 32.24,
+          "boletin": "2026-10-18",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        }
+      ]
+    },
+    {
+      "id": "cde",
+      "fecha": "2026-11-20",
+      "values": [
+        {
+          "nivel": 20.12,
+          "boletin": "2026-11-20",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        },
+        {
+          "nivel": 20.76,
+          "boletin": "2026-11-21",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        }
+      ]
+    },
+    {
+      "id": "cde",
+      "fecha": "2026-12-03",
+      "values": [
+        {
+          "nivel": 21.78,
+          "boletin": "2026-12-03",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        },
+        {
+          "nivel": 21.2,
+          "boletin": "2026-12-04",
+          "source": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+        }
+      ]
+    }
+  ],
+  "fuentes": {
+    "dmh": {
+      "estado": "verified",
+      "emision": "2026-12-14",
+      "consulta": "2026-12-15T14:02:07.970934+00:00",
+      "error": null
+    },
+    "ina": {
+      "estado": "available",
+      "emision": "2026-12-14",
+      "consulta": "2026-12-15T14:02:07.970934+00:00",
+      "error": null
+    },
+    "rain": {
+      "estado": "available",
+      "emision": null,
+      "consulta": "2026-12-15T14:02:07.970934+00:00",
+      "error": null
+    },
+    "glofas": {
+      "estado": "unvalidated",
+      "emision": null,
+      "consulta": "2026-12-15T14:02:07.970934+00:00",
+      "error": null
+    }
+  },
+  "metrics": []
+}

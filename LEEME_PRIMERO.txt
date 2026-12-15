@@ -1,18 +1,21 @@
-GEOlab C17 | Instalación completa en el repositorio de prueba
+GEOLAB | PUBLICACIÓN OFICIAL · 15/12/2026
+Repositorio: geolabaep/geolab-observatorio (main)
+Versión pública 1.0.0, edición integral.
 
-1. Hacer una copia del repositorio de prueba actual (incluidos datos y workflows). Si existen registros nuevos desde la copia del 14/12/2026, conservar los archivos de datos más recientes y revisar compatibilidad antes de reemplazarlos.
-2. Descomprimir el ZIP en una carpeta temporal. No subir el ZIP sin extraer.
-3. Usar GitHub Desktop: File > Clone repository > geolabaep/geolab-observatorio-prueba. Seleccionar main. Repository > Show in Explorer.
-4. Copiar el CONTENIDO de la carpeta descomprimida a la carpeta clonada, sin alterar .git. Incluir .github y .nojekyll (mostrar elementos ocultos en Windows). Conservar otros archivos existentes. Verificar index.html en la raíz, inundaciones/index.html y cateura/index.html por separado.
-5. En GitHub, Settings > Pages > Build and deployment > Source > GitHub Actions. En Settings > Actions > General, comprobar que Actions esté habilitado. Los workflows declaran los permisos necesarios. Si la organización bloquea los permisos, solicitar autorización al administrador.
-6. En GitHub Desktop revisar cambios, Commit to main y Push origin. Mensaje sugerido: GEOlab C17 - Restauración integral y fuentes reales.
-7. En Actions ejecutar Publicar observatorios GEOlab; verificar build y deploy. Después ejecutar Actualizar pronósticos reales y Cateura y Actualizar datos desde DMH (operacion ambos). Revisar los resultados y errores de fuentes. El workflow de publicación se ejecuta también tras las consultas automáticas.
-8. Abrir las tres rutas y hacer Ctrl+F5. Verificar la compilación Mineral C17 en el Hidrológico.
-9. Las estadísticas requieren GA4_PROPERTY_ID (variable) y GA4_SERVICE_ACCOUNT_JSON (secret). No incluir credenciales en los archivos ni copiar las de producción sin autorización. El visor de prueba no envía tráfico a Analytics. El administrador de niveles usa un token autorizado introducido por el operador.
+1. Desde el navegador, usar preferentemente GEOlab_Oficial_Migracion_Segura.zip, que omite los datos operativos ya existentes. El ZIP COMPLETO es una copia integral de respaldo, con datos al 15/12/2026; no sobrescribir históricos posteriores ni las estadísticas vigentes.
+2. Extraer el ZIP y seleccionar el CONTENIDO de la carpeta extraída (index.html, assets, cateura, inundaciones, etc.). No arrastrar la carpeta contenedora ni el ZIP.
+   https://github.com/geolabaep/geolab-observatorio/upload/main
+3. Hacer commit en main. Verificar que index.html, inundaciones/index.html y cateura/index.html estén en sus rutas exactas.
+4. Extraer GEOlab_Oficial_Workflows.zip y subir los 4 archivos a la carpeta EXISTENTE .github/workflows (no a la raíz).
+   https://github.com/geolabaep/geolab-observatorio/upload/main/.github/workflows
+5. Settings > Pages > Source: GitHub Actions. No crear workflows de plantilla. Ejecutar Publicar observatorios GEOlab y verificar el resultado.
+6. Ejecutar Actualizar datos desde DMH y Actualizar pronósticos reales y Cateura, de a uno; revisar sus registros y la publicación posterior. Verificar Actualizar visualizaciones; mantener los secretos y variables GA4 existentes.
+7. Comprobar en escritorio y celular los tres enlaces:
+   https://geolabaep.github.io/geolab-observatorio/
+   https://geolabaep.github.io/geolab-observatorio/inundaciones/
+   https://geolabaep.github.io/geolab-observatorio/cateura/
 
-Rutas:
-https://geolabaep.github.io/geolab-observatorio-prueba/
-https://geolabaep.github.io/geolab-observatorio-prueba/inundaciones/
-https://geolabaep.github.io/geolab-observatorio-prueba/cateura/
-
-No reemplazar todavía el repositorio de producción.
+DATOS: 142 boletines (20/07/2026 a 15/12/2026) y 560 registros recuperados; la serie también incluye semillas anteriores. 31 estaciones, 27 coordenadas disponibles (3 provisionales), 4 pendientes. 284 lecturas pendientes de recuperar desde 06/06/2026; no se interpolan.
+Pronóstico DMH: 21/12 7,17 m, 28/12 7,72 m (emisión 14/12, incertidumbre ±0,20 m). El visor muestra el horizonte de 7 días. Datos complementarios de lluvia e INA reales. GloFAS se consulta pero no se muestran sus caudales por falta de validación espacial. Cateura es una evaluación preliminar, no una alerta oficial; falta validación de cotas, datum y estado físico de diques.
+Validaciones: integridad de los históricos y coordenadas, sintaxis JS, pruebas de DMH e históricos, extracción de pronósticos. La nueva prueba visual local fue bloqueada por el navegador del entorno; validar el despliegue público y servicios externos.
+No se incluyen credenciales ni claves de GA4. No borrar el repositorio oficial ni cambiar su URL.

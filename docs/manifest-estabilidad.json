@@ -1,0 +1,91 @@
+{
+  "base": "b3ee82a6a34f131040505743cf1d393dcd0b9729",
+  "archivosOriginales": 61,
+  "archivosFinales": 73,
+  "eliminados": [],
+  "modificados": [
+    ".github/workflows/actualizar-dmh.yml",
+    ".github/workflows/actualizar-pronosticos.yml",
+    ".github/workflows/actualizar-visualizaciones.yml",
+    ".github/workflows/publicar-pages.yml",
+    "automation/dmh-sync.js",
+    "cateura/index.html",
+    "version.json"
+  ],
+  "agregados": [
+    "automation/build-cache.js",
+    "automation/build-status.js",
+    "automation/integrity-baseline.json",
+    "automation/integrity.js",
+    "automation/test-cateura.js",
+    "automation/test-integrity.js",
+    "data/integridad/pronosticos.json",
+    "data/integridad/revisiones.json",
+    "docs/ESTABILIDAD_1.0.1.md",
+    "docs/manifest-estabilidad.json",
+    "estado/estado.json",
+    "estado/index.html"
+  ],
+  "protegidos": [
+    {
+      "ruta": "data/GEOlab_auditoria_geografica_C14.csv",
+      "sha256": "abc6c7b249b60e41f88390b689bc887882c980d4a9baaf6aa85a16514ed22080"
+    },
+    {
+      "ruta": "data/GEOlab_estaciones_C14.geojson",
+      "sha256": "c272c43f330d37ed76da4fa0314928d827bd7f266095cf1129df937cccbb4089"
+    },
+    {
+      "ruta": "data/auditoria-recuperacion.json",
+      "sha256": "9c667361a2f5281f7862a9fdc88807fd6d21e7021228f37582f2eb65ea3766fa"
+    },
+    {
+      "ruta": "data/auditoria.js",
+      "sha256": "e93d2d66cd4709695f1b1e881152ef2e389dc0f88e08729f5a189764d897651c"
+    },
+    {
+      "ruta": "data/datos.js",
+      "sha256": "c4af404b8f53733452d0fb746b06fb2a0a320d32862ac2c5178e30bbc87a0d5b"
+    },
+    {
+      "ruta": "data/historico-dmh.json",
+      "sha256": "26d3981f368be7ef7a17ed5a43c048d89c806bbebb7841ce8dde04bba093df05"
+    },
+    {
+      "ruta": "data/perspectiva-trimestral.json",
+      "sha256": "853315eb0ceced75cd17aa04a94785ec6a2a06b19260aae0156a0bce3e37ff43"
+    },
+    {
+      "ruta": "data/pronosticos-regionales.json",
+      "sha256": "2892c80bb74dc266b1a77af180a0c939d8085fb3261f8d7b7ee5c812c5753eb1"
+    },
+    {
+      "ruta": "data/recuperados-dmh.js",
+      "sha256": "68e5367e2f35b65614727f56571587bee5f025113ce8793f8f5d0aecbf955840"
+    },
+    {
+      "ruta": "data/recuperados-dmh.json",
+      "sha256": "d1f613496e2ca5f88fbfc33469e410860546ad5173774f9d1a5b7dfa6f6d6d90"
+    },
+    {
+      "ruta": "data/visualizaciones.json",
+      "sha256": "6961c1a70775f3e182966fb1f557bd7c7cf7722e4526d051fd480a2bbaa34655"
+    },
+    {
+      "ruta": "index.html",
+      "sha256": "9d832a33dd4e70eb28b6f94fc4dcb5ed5730de17c8ac2a945ae515a41526a533"
+    },
+    {
+      "ruta": "inundaciones/index.html",
+      "sha256": "445a2837bb3e93c30b06ce29be582946db6015a6fc951779fd2582692f8c4eed"
+    },
+    {
+      "ruta": "inundaciones/inundaciones/index.html",
+      "sha256": "445a2837bb3e93c30b06ce29be582946db6015a6fc951779fd2582692f8c4eed"
+    },
+    {
+      "ruta": "inundaciones/pronostico-asuncion.json",
+      "sha256": "04be64fc8b16cde9601488d2a8981af9a0cde78dd07580f45c8b6358dadb06ba"
+    }
+  ]
+}

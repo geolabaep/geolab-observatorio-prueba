@@ -138,7 +138,11 @@ def ina():
 def run():
     old=read('data/pronosticos-regionales.json');result={};errors={}
     for key,fun in [('dmh',dmh),('glofas',glofas),('rain',rain),('ina',ina)]:
-        try:result[key]=fun();print(key,'OK')
+        try:
+            result[key]=fun()
+            if key=='glofas':
+                result[key].update(status='unvalidated',reason='Celda del cauce principal pendiente de validación; no usar como caudal de Asunción.')
+            print(key,'OK')
         except Exception as e:
             errors[key]=str(e)[:350];print(key,'ERROR',e,file=sys.stderr)
             previous=old.get(key,{})

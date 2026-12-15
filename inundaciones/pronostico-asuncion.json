@@ -2,7 +2,7 @@
   "status": "verified",
   "station": "2000086218",
   "issued": "2026-12-14",
-  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_14dic2026.pdf",
+  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_14dic2026-1.pdf",
   "uncertainty": 0.2,
   "baseline": {
     "fecha": "2026-12-14",
@@ -18,5 +18,5 @@
       "nivel": 7.72
     }
   ],
-  "retrievedAt": "2026-12-14T23:17:20.336936+00:00"
+  "retrievedAt": "2026-12-15T12:26:31.774639+00:00"
 }

@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: actualizar-dmh
+  group: geolab-analytics
   cancel-in-progress: false
 jobs:
   analytics:
@@ -39,6 +39,8 @@ jobs:
               echo 'Conflicto real de archivos. No se sobrescribieron datos remotos.'
               exit 1
             fi
+            node automation/validate-repository.js
+            node automation/integrity.js validate origin/main
             if git push origin HEAD:main; then
               exit 0
             fi

@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: actualizar-dmh
+  group: geolab-pronosticos
   cancel-in-progress: false
 jobs:
   pronosticos:
@@ -16,19 +16,26 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Probar extracción y vigencia
         run: python automation/test-pronosticos.py
+      - name: Conservar emisión anterior
+        run: node automation/integrity.js capture
       - name: Consultar fuentes independientes
         id: fetch
         continue-on-error: true
         run: python automation/pronosticos.py
       - name: Guardar resultados y estado de fuentes
         run: |
-          git add data/pronosticos-regionales.json inundaciones/pronostico-asuncion.json
+          node automation/integrity.js capture
+          node automation/integrity.js validate HEAD
+          git add data/pronosticos-regionales.json inundaciones/pronostico-asuncion.json data/integridad/pronosticos.json
           git diff --cached --quiet && exit 0
           git config user.name 'GEOlab Bot'
           git config user.email 'geolab.aep@gmail.com'
@@ -41,6 +48,8 @@ jobs:
               echo 'Conflicto real de archivos. No se sobrescribieron datos remotos.'
               exit 1
             fi
+            node automation/validate-repository.js
+            node automation/integrity.js validate origin/main
             if git push origin HEAD:main; then
               exit 0
             fi

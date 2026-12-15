@@ -24,7 +24,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: actualizar-dmh
+  group: geolab-dmh
   cancel-in-progress: false
 
 jobs:
@@ -45,7 +45,7 @@ jobs:
         id: sync
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.operacion != 'historial' }}
         continue-on-error: true
-        run: node automation/dmh-sync.js
+        run: node automation/dmh-sync.js --no-index
 
       - name: Recuperar historial oficial
         id: backfill
@@ -57,13 +57,16 @@ jobs:
         run: |
           node automation/test-dmh.js
           node automation/test-history.js
+          node automation/integrity.js archive HEAD
+          node automation/validate-repository.js
+          node automation/integrity.js validate HEAD
           node --check data/datos.js
           node -e "const h=require('./data/historico-dmh.json'); if(!Array.isArray(h.boletines)) process.exit(1)"
           find js -name '*.js' -print0 | xargs -0 -n1 node --check
 
-      - name: Guardar historial y actualizar visor
+      - name: Guardar historial y revisiones
         run: |
-          if git diff --quiet -- data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html; then
+          if git diff --quiet -- data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json data/integridad/revisiones.json; then
             echo "DMH todavía no publicó cambios."
             exit 0
           fi
@@ -71,8 +74,8 @@ jobs:
           git config user.name "GEOlab Bot Hidrológico"
           git config user.email "geolab.aep@gmail.com"
 
-          git add data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json index.html
-          git commit -m "Guardar boletín DMH y actualizar visor"
+          git add data/datos.js data/historico-dmh.json data/recuperados-dmh.json data/recuperados-dmh.js data/auditoria-recuperacion.json data/integridad/revisiones.json
+          git commit -m "Guardar boletín DMH y revisiones"
           # Conservar cambios remotos; nunca forzar la escritura.
           for intento in 1 2 3; do
             git fetch origin main
@@ -81,6 +84,8 @@ jobs:
               echo 'Conflicto real de archivos. No se sobrescribieron datos remotos.'
               exit 1
             fi
+            node automation/validate-repository.js
+            node automation/integrity.js validate origin/main
             if git push origin HEAD:main; then
               exit 0
             fi

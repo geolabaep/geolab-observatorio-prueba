@@ -3358,5 +3358,17 @@
     "fecha": "2026-12-13",
     "nivel": 5.11,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086029&page=1"
+  },
+  {
+    "id": "pozo_hondo",
+    "fecha": "2026-12-15",
+    "nivel": 3.06,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086067&page=1"
+  },
+  {
+    "id": "rosario",
+    "fecha": "2026-12-15",
+    "nivel": 7.86,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086183&page=1"
   }
 ]

@@ -3370,5 +3370,11 @@
     "fecha": "2026-12-15",
     "nivel": 7.86,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086183&page=1"
+  },
+  {
+    "id": "estacion_arirai",
+    "fecha": "2026-12-16",
+    "nivel": 5.32,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086029&page=1"
   }
 ]

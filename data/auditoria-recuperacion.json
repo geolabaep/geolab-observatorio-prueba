@@ -1,13 +1,13 @@
 {
-  "actualizadoEn": "2026-12-16T20:42:23.429Z",
+  "actualizadoEn": "2026-12-17T17:33:34.866Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-17",
-  "hasta": "2026-12-16",
+  "desde": "2026-11-18",
+  "hasta": "2026-12-17",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 2,
-  "total": 562,
+  "agregados": 1,
+  "total": 563,
   "pendientes": 58,
   "estaciones": {
     "puerto_ladario": {
@@ -19,7 +19,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-16"
+        "2026-12-17"
       ]
     },
     "puerto_murtinho": {
@@ -31,7 +31,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-16"
+        "2026-12-17"
       ]
     },
     "caceres": {
@@ -43,7 +43,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-16"
+        "2026-12-17"
       ]
     },
     "isla_margarita": {
@@ -106,8 +106,8 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 4,
+      "recuperados": 0,
+      "faltantesAntes": 3,
       "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-12",
@@ -121,13 +121,14 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesAntes": 5,
+      "faltantesDespues": 5,
       "fechasPendientes": [
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "villeta": {
@@ -229,7 +230,7 @@
         "2026-11-21",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-16"
+        "2026-12-17"
       ]
     },
     "cerrito": {
@@ -331,8 +332,8 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 3,
+      "recuperados": 0,
+      "faltantesAntes": 2,
       "faltantesDespues": 2,
       "fechasPendientes": [
         "2026-12-03",
@@ -348,7 +349,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-20",
@@ -377,20 +377,19 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "estacion_arirai": {
       "codigo": "2000086029",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 1,
       "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-16"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     }
   },
   "errores": []

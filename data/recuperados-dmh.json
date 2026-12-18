@@ -3252,10 +3252,22 @@
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086255&page=1"
   },
   {
+    "id": "pozo_hondo",
+    "fecha": "2026-12-09",
+    "nivel": 3.72,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086067&page=1"
+  },
+  {
     "id": "puerto_antequera",
     "fecha": "2026-12-09",
     "nivel": 6.5,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086184&page=1"
+  },
+  {
+    "id": "puerto_tigre",
+    "fecha": "2026-12-09",
+    "nivel": 5.75,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086209&page=1"
   },
   {
     "id": "rosario",

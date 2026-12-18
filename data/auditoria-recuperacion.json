@@ -1,14 +1,14 @@
 {
-  "actualizadoEn": "2026-12-17T17:33:34.866Z",
+  "actualizadoEn": "2026-12-18T17:16:41.744Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-18",
-  "hasta": "2026-12-17",
+  "desde": "2026-11-19",
+  "hasta": "2026-12-18",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 1,
-  "total": 563,
-  "pendientes": 58,
+  "agregados": 2,
+  "total": 565,
+  "pendientes": 57,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
@@ -19,7 +19,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-17"
+        "2026-12-18"
       ]
     },
     "puerto_murtinho": {
@@ -31,7 +31,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-17"
+        "2026-12-18"
       ]
     },
     "caceres": {
@@ -40,10 +40,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "isla_margarita": {
@@ -197,15 +198,13 @@
     },
     "puerto_tigre": {
       "codigo": "2000086209",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 1,
       "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-09"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "salto_guaira": {
       "codigo": "2000086210",
@@ -223,14 +222,13 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesAntes": 4,
+      "faltantesDespues": 4,
       "fechasPendientes": [
-        "2026-11-18",
         "2026-11-21",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-17"
+        "2026-12-18"
       ]
     },
     "cerrito": {
@@ -305,13 +303,15 @@
     },
     "san_cosme": {
       "codigo": "2000086295",
-      "paginas": 0,
+      "paginas": 2,
       "completo": true,
-      "registrosConsultados": 0,
+      "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 0,
-      "faltantesDespues": 0,
-      "fechasPendientes": []
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
+      "fechasPendientes": [
+        "2026-12-18"
+      ]
     },
     "encarnacion": {
       "codigo": "2000086297",
@@ -332,12 +332,11 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 1,
       "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-03",
-        "2026-12-09"
+        "2026-12-03"
       ]
     },
     "villa_florida": {
@@ -349,7 +348,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-21",
@@ -378,16 +376,17 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "estacion_arirai": {
       "codigo": "2000086029",
-      "paginas": 1,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 15,
-      "recuperados": 1,
-      "faltantesAntes": 1,
+      "registrosConsultados": 0,
+      "recuperados": 0,
+      "faltantesAntes": 0,
       "faltantesDespues": 0,
       "fechasPendientes": []
     }

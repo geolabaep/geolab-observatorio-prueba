@@ -1,14 +1,14 @@
 {
-  "actualizadoEn": "2026-12-18T17:16:41.744Z",
+  "actualizadoEn": "2026-12-19T16:25:58.306Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-19",
-  "hasta": "2026-12-18",
+  "desde": "2026-11-20",
+  "hasta": "2026-12-19",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 2,
+  "agregados": 0,
   "total": 565,
-  "pendientes": 57,
+  "pendientes": 59,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
@@ -198,11 +198,11 @@
     },
     "puerto_tigre": {
       "codigo": "2000086209",
-      "paginas": 1,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 15,
-      "recuperados": 1,
-      "faltantesAntes": 1,
+      "registrosConsultados": 0,
+      "recuperados": 0,
+      "faltantesAntes": 0,
       "faltantesDespues": 0,
       "fechasPendientes": []
     },
@@ -222,13 +222,14 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesAntes": 5,
+      "faltantesDespues": 5,
       "fechasPendientes": [
         "2026-11-21",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     "cerrito": {
@@ -319,12 +320,13 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 3,
-      "faltantesDespues": 3,
+      "faltantesAntes": 4,
+      "faltantesDespues": 4,
       "fechasPendientes": [
         "2026-12-04",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-19"
       ]
     },
     "pozo_hondo": {
@@ -332,8 +334,8 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 2,
+      "recuperados": 0,
+      "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
         "2026-12-03"
@@ -348,7 +350,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-19",
         "2026-11-20",
         "2026-11-21",
         "2026-11-22",
@@ -377,7 +378,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     "estacion_arirai": {

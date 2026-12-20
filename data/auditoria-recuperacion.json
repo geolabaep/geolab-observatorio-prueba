@@ -1,14 +1,14 @@
 {
-  "actualizadoEn": "2026-12-19T16:25:58.306Z",
+  "actualizadoEn": "2026-12-20T16:42:34.855Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-20",
-  "hasta": "2026-12-19",
+  "desde": "2026-11-21",
+  "hasta": "2026-12-20",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
   "agregados": 0,
   "total": 565,
-  "pendientes": 59,
+  "pendientes": 64,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
@@ -16,10 +16,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     "puerto_murtinho": {
@@ -28,10 +29,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     "caceres": {
@@ -40,11 +42,12 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 2,
-      "faltantesDespues": 2,
+      "faltantesAntes": 3,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-20"
       ]
     },
     "isla_margarita": {
@@ -222,14 +225,15 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesAntes": 6,
+      "faltantesDespues": 6,
       "fechasPendientes": [
         "2026-11-21",
         "2026-12-06",
         "2026-12-07",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ]
     },
     "cerrito": {
@@ -335,10 +339,11 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-20"
       ]
     },
     "villa_florida": {
@@ -350,7 +355,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-20",
         "2026-11-21",
         "2026-11-22",
         "2026-11-23",
@@ -379,7 +383,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ]
     },
     "estacion_arirai": {

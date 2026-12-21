@@ -19,55 +19,55 @@
         "nivel": 7.72
       }
     ],
-    "retrievedAt": "2026-12-21T06:20:22.340805+00:00"
+    "retrievedAt": "2026-12-21T16:13:37.029544+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-21T06:20:22.340805+00:00",
+    "retrievedAt": "2026-12-21T16:13:37.029544+00:00",
     "points": [
       {
         "fecha": "2026-12-22",
-        "river_discharge_mean": 1.32,
-        "river_discharge_p25": 1.02,
-        "river_discharge_p75": 1.5
+        "river_discharge_mean": 1.43,
+        "river_discharge_p25": 1.26,
+        "river_discharge_p75": 1.48
       },
       {
         "fecha": "2026-12-23",
-        "river_discharge_mean": 0.86,
-        "river_discharge_p25": 0.77,
-        "river_discharge_p75": 0.93
+        "river_discharge_mean": 0.94,
+        "river_discharge_p25": 0.88,
+        "river_discharge_p75": 0.95
       },
       {
         "fecha": "2026-12-24",
-        "river_discharge_mean": 0.7,
-        "river_discharge_p25": 0.66,
-        "river_discharge_p75": 0.73
+        "river_discharge_mean": 0.76,
+        "river_discharge_p25": 0.73,
+        "river_discharge_p75": 0.77
       },
       {
         "fecha": "2026-12-25",
-        "river_discharge_mean": 0.62,
-        "river_discharge_p25": 0.59,
-        "river_discharge_p75": 0.63
+        "river_discharge_mean": 0.67,
+        "river_discharge_p25": 0.66,
+        "river_discharge_p75": 0.67
       },
       {
         "fecha": "2026-12-26",
-        "river_discharge_mean": 0.63,
-        "river_discharge_p25": 0.55,
-        "river_discharge_p75": 0.58
+        "river_discharge_mean": 0.61,
+        "river_discharge_p25": 0.6,
+        "river_discharge_p75": 0.62
       },
       {
         "fecha": "2026-12-27",
-        "river_discharge_mean": 1.55,
-        "river_discharge_p25": 0.6,
-        "river_discharge_p75": 2.21
+        "river_discharge_mean": 1.18,
+        "river_discharge_p25": 0.64,
+        "river_discharge_p75": 1.4
       },
       {
         "fecha": "2026-12-28",
-        "river_discharge_mean": 3.11,
-        "river_discharge_p25": 1.11,
-        "river_discharge_p75": 3.44
+        "river_discharge_mean": 3.79,
+        "river_discharge_p25": 1.44,
+        "river_discharge_p75": 4.86
       }
     ],
     "grid": {
@@ -86,12 +86,12 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-21T06:20:22.340805+00:00",
+    "retrievedAt": "2026-12-21T16:13:37.029544+00:00",
     "points": [
       {
         "fecha": "2026-12-22",
         "precipitation_sum": 0.0,
-        "precipitation_probability_max": 4
+        "precipitation_probability_max": 2
       },
       {
         "fecha": "2026-12-23",
@@ -101,7 +101,7 @@
       {
         "fecha": "2026-12-24",
         "precipitation_sum": 0.0,
-        "precipitation_probability_max": 2
+        "precipitation_probability_max": 1
       },
       {
         "fecha": "2026-12-25",
@@ -110,17 +110,17 @@
       },
       {
         "fecha": "2026-12-26",
-        "precipitation_sum": 15.6,
-        "precipitation_probability_max": 67
+        "precipitation_sum": 0.9,
+        "precipitation_probability_max": 59
       },
       {
         "fecha": "2026-12-27",
-        "precipitation_sum": 8.2,
-        "precipitation_probability_max": 86
+        "precipitation_sum": 27.6,
+        "precipitation_probability_max": 76
       },
       {
         "fecha": "2026-12-28",
-        "precipitation_sum": 6.8,
+        "precipitation_sum": 20.6,
         "precipitation_probability_max": 76
       }
     ],
@@ -143,7 +143,7 @@
     "points": [],
     "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-21T06:20:22.340805+00:00",
+  "checkedAt": "2026-12-21T16:13:37.029544+00:00",
   "errors": {
     "ina": "Informe INA fuera de vigencia"
   }

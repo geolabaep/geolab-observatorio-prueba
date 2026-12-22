@@ -3418,5 +3418,23 @@
     "fecha": "2026-12-19",
     "nivel": 9.8,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086297&page=1"
+  },
+  {
+    "id": "caceres",
+    "fecha": "2026-12-21",
+    "nivel": 2.62,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
+    "id": "puerto_ladario",
+    "fecha": "2026-12-21",
+    "nivel": 1.53,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082001&page=1"
+  },
+  {
+    "id": "puerto_murtinho",
+    "fecha": "2026-12-21",
+    "nivel": 7.36,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
   }
 ]

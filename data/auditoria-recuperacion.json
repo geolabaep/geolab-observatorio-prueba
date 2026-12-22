@@ -1,38 +1,34 @@
 {
-  "actualizadoEn": "2026-12-21T20:43:03.064Z",
+  "actualizadoEn": "2026-12-22T18:39:24.878Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-22",
-  "hasta": "2026-12-21",
+  "desde": "2026-11-23",
+  "hasta": "2026-12-22",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 5,
-  "total": 570,
-  "pendientes": 58,
+  "agregados": 3,
+  "total": 573,
+  "pendientes": 55,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
+      "registrosConsultados": 15,
       "recuperados": 1,
-      "faltantesAntes": 2,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-21"
-      ]
+      "faltantesAntes": 1,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "puerto_murtinho": {
       "codigo": "2000082002",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
+      "registrosConsultados": 15,
       "recuperados": 1,
-      "faltantesAntes": 2,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-21"
-      ]
+      "faltantesAntes": 1,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "caceres": {
       "codigo": "2000082003",
@@ -40,11 +36,10 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 1,
-      "faltantesAntes": 3,
-      "faltantesDespues": 2,
+      "faltantesAntes": 2,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-17",
-        "2026-12-21"
+        "2026-12-17"
       ]
     },
     "isla_margarita": {
@@ -83,10 +78,9 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesAntes": 3,
+      "faltantesDespues": 3,
       "fechasPendientes": [
-        "2026-11-22",
         "2026-11-23",
         "2026-11-24",
         "2026-11-25"
@@ -221,14 +215,14 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 5,
+      "recuperados": 0,
+      "faltantesAntes": 4,
       "faltantesDespues": 4,
       "fechasPendientes": [
         "2026-12-06",
         "2026-12-07",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-22"
       ]
     },
     "cerrito": {
@@ -293,13 +287,15 @@
     },
     "ita_cora": {
       "codigo": "2000086288",
-      "paginas": 0,
+      "paginas": 2,
       "completo": true,
-      "registrosConsultados": 0,
+      "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 0,
-      "faltantesDespues": 0,
-      "fechasPendientes": []
+      "faltantesAntes": 1,
+      "faltantesDespues": 1,
+      "fechasPendientes": [
+        "2026-12-22"
+      ]
     },
     "san_cosme": {
       "codigo": "2000086295",
@@ -318,8 +314,8 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 1,
-      "faltantesAntes": 4,
+      "recuperados": 0,
+      "faltantesAntes": 3,
       "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-04",
@@ -349,7 +345,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-22",
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
@@ -378,7 +373,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "estacion_arirai": {

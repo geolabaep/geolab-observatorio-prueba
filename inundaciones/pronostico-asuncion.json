@@ -2,7 +2,7 @@
   "status": "verified",
   "station": "2000086218",
   "issued": "2026-12-21",
-  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_21dic2026-2.pdf",
+  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_21dic2026-3.pdf",
   "uncertainty": 0.2,
   "baseline": {
     "fecha": "2026-12-21",
@@ -18,5 +18,5 @@
       "nivel": 9.97
     }
   ],
-  "retrievedAt": "2026-12-22T01:00:01.972728+00:00"
+  "retrievedAt": "2026-12-22T14:37:55.463175+00:00"
 }

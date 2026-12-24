@@ -41913,6 +41913,446 @@ const DMH_AUTO_SEEDS = [
         source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
       }
     }
+  },
+  {
+    fecha: "2026-12-24",
+    estaciones: {
+      puerto_ladario: {
+        nivel: 1.52,
+        variacion: -0.01,
+        fecha: "2026-12-22",
+        minimo: {
+          nivel: -0.68,
+          fecha: "2024-10-16"
+        },
+        maximo: {
+          nivel: 4.24,
+          fecha: "2023-07-18"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      puerto_murtinho: {
+        nivel: 7.35,
+        variacion: -0.01,
+        fecha: "2026-12-22",
+        minimo: {
+          nivel: 0.53,
+          fecha: "2024-10-24"
+        },
+        maximo: {
+          nivel: 9.75,
+          fecha: "1982-06-26"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      caceres: {
+        nivel: 2.64,
+        variacion: 0.02,
+        fecha: "2026-12-22",
+        minimo: {
+          nivel: 0.26,
+          fecha: "2021-09-27"
+        },
+        maximo: {
+          nivel: 5.47,
+          fecha: "2023-03-29"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      isla_margarita: {
+        nivel: 7.29,
+        variacion: -0.02,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.54,
+          fecha: "2024-10-23"
+        },
+        maximo: {
+          nivel: 7.7,
+          fecha: "2018-03-12"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      fuerte_olimpo: {
+        nivel: 6.75,
+        variacion: 0,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -1.58,
+          fecha: "1971-10-26"
+        },
+        maximo: {
+          nivel: 9.6,
+          fecha: "1988-06-09"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      bahia_negra: {
+        nivel: 4.65,
+        variacion: 0.07,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -1.32,
+          fecha: "1971-09-26"
+        },
+        maximo: {
+          nivel: 6.95,
+          fecha: "1982-06-13"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      vallemi: {
+        nivel: 7.82,
+        variacion: -0.02,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.42,
+          fecha: "1971-09-24"
+        },
+        maximo: {
+          nivel: 8.56,
+          fecha: "1982-06-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      concepcion: {
+        nivel: 9.69,
+        variacion: 0.04,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.34,
+          fecha: "1968-01-07"
+        },
+        maximo: {
+          nivel: 9.69,
+          fecha: "2026-12-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      rosario: {
+        nivel: 9.1,
+        variacion: 0.04,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.62,
+          fecha: "2024-10-30"
+        },
+        maximo: {
+          nivel: 9.1,
+          fecha: "2026-12-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      puerto_antequera: {
+        nivel: 8.82,
+        variacion: 0.06,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.49,
+          fecha: "2024-10-31"
+        },
+        maximo: {
+          nivel: 8.82,
+          fecha: "2026-12-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      villeta: {
+        nivel: 8.79,
+        variacion: 0.12,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -1.21,
+          fecha: "2024-11-01"
+        },
+        maximo: {
+          nivel: 8.94,
+          fecha: "1983-05-30"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      asuncion: {
+        nivel: 8.94,
+        variacion: 0.12,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -1.61,
+          fecha: "2024-11-02"
+        },
+        maximo: {
+          nivel: 9.01,
+          fecha: "1983-05-29"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      ita_enramada: {
+        nivel: 9.1,
+        variacion: 0.11,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -1.04,
+          fecha: "2024-11-01"
+        },
+        maximo: {
+          nivel: 9.1,
+          fecha: "2026-12-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      humaita: {
+        nivel: 8.4,
+        variacion: 0.23,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.25,
+          fecha: "2021-10-02"
+        },
+        maximo: {
+          nivel: 8.4,
+          fecha: "2026-12-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      alberdi: {
+        nivel: 9.75,
+        variacion: 0.19,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.77,
+          fecha: "2024-11-08"
+        },
+        maximo: {
+          nivel: 10.14,
+          fecha: "1992-06-10"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      pilar: {
+        nivel: 8.97,
+        variacion: 0.16,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.49,
+          fecha: "1944-10-06"
+        },
+        maximo: {
+          nivel: 10.05,
+          fecha: "1983-05-29"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      puerto_tigre: {
+        nivel: 6.86,
+        variacion: -0.1,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 2.01,
+          fecha: "2026-04-09"
+        },
+        maximo: {
+          nivel: 7.91,
+          fecha: "2026-11-27"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      salto_guaira: {
+        nivel: 7.79,
+        variacion: -0.05,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 3.16,
+          fecha: "2020-12-13"
+        },
+        maximo: {
+          nivel: 21.37,
+          fecha: "2026-12-09"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      cde: {
+        nivel: 33.09,
+        variacion: -0.21,
+        fecha: "2026-12-22",
+        minimo: {
+          nivel: 2.71,
+          fecha: "2021-07-05"
+        },
+        maximo: {
+          nivel: 33.3,
+          fecha: "2026-12-21"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      cerrito: {
+        nivel: 7.15,
+        variacion: -0.18,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.4,
+          fecha: "2021-12-29"
+        },
+        maximo: {
+          nivel: 7.4,
+          fecha: "2026-12-22"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      ita_piru: {
+        nivel: 9.87,
+        variacion: 0.02,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.02,
+          fecha: "2022-02-04"
+        },
+        maximo: {
+          nivel: 9.94,
+          fecha: "2021-05-08"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      paso_patria: {
+        nivel: 8.72,
+        variacion: -0.03,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.01,
+          fecha: "2022-01-13"
+        },
+        maximo: {
+          nivel: 9.83,
+          fecha: "2025-09-20"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      ayolas: {
+        nivel: 6.38,
+        variacion: 0.06,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0,
+          fecha: "2007-09-13"
+        },
+        maximo: {
+          nivel: 6.65,
+          fecha: "1997-02-07"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      panchito_lopez: {
+        nivel: 7.37,
+        variacion: -0.03,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.1,
+          fecha: "2020-10-23"
+        },
+        maximo: {
+          nivel: 7.63,
+          fecha: "2026-12-19"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      coratei: {
+        nivel: 6.33,
+        variacion: 0.05,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: -0.29,
+          fecha: "2022-02-22"
+        },
+        maximo: {
+          nivel: 7.71,
+          fecha: "2026-12-03"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      ita_cora: {
+        nivel: 9,
+        variacion: -0.05,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.6,
+          fecha: "2021-05-24"
+        },
+        maximo: {
+          nivel: 9.05,
+          fecha: "2026-12-23"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      san_cosme: {
+        nivel: 9.6,
+        variacion: 0.1,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0.75,
+          fecha: "2025-03-28"
+        },
+        maximo: {
+          nivel: 10.38,
+          fecha: "2026-10-18"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      encarnacion: {
+        nivel: 9.89,
+        variacion: 0.09,
+        fecha: "2026-12-22",
+        minimo: {
+          nivel: 3.1,
+          fecha: "2026-04-11"
+        },
+        maximo: {
+          nivel: 12,
+          fecha: "2023-12-31"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      pozo_hondo: {
+        nivel: 3.06,
+        variacion: -0.05,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 0,
+          fecha: "2024-12-10"
+        },
+        maximo: {
+          nivel: 5.73,
+          fecha: "2026-01-24"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      },
+      villa_florida: {
+        nivel: 0.32,
+        variacion: 0.32,
+        fecha: "2025-02-28",
+        minimo: {
+          nivel: -0.01,
+          fecha: "2023-02-14"
+        },
+        maximo: {
+          nivel: 5.66,
+          fecha: "2023-11-07"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php",
+        estado: "antiguo"
+      },
+      estacion_arirai: {
+        nivel: 5.66,
+        variacion: 0.01,
+        fecha: "2026-12-24",
+        minimo: {
+          nivel: 2.06,
+          fecha: "2024-10-09"
+        },
+        maximo: {
+          nivel: 6.78,
+          fecha: "2023-07-29"
+        },
+        source: "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
+      }
+    }
   }
 ];
 /* DMH_AUTO_END */

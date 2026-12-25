@@ -3442,5 +3442,59 @@
     "fecha": "2026-12-21",
     "nivel": 7.36,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
+  },
+  {
+    "id": "ita_cora",
+    "fecha": "2026-12-22",
+    "nivel": 9,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086288&page=1"
+  },
+  {
+    "id": "caceres",
+    "fecha": "2026-12-23",
+    "nivel": 2.63,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
+    "id": "cde",
+    "fecha": "2026-12-23",
+    "nivel": 33.33,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086248&page=1"
+  },
+  {
+    "id": "encarnacion",
+    "fecha": "2026-12-23",
+    "nivel": 10.05,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086297&page=1"
+  },
+  {
+    "id": "puerto_ladario",
+    "fecha": "2026-12-23",
+    "nivel": 1.52,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082001&page=1"
+  },
+  {
+    "id": "puerto_murtinho",
+    "fecha": "2026-12-23",
+    "nivel": 7.34,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
+  },
+  {
+    "id": "caceres",
+    "fecha": "2026-12-24",
+    "nivel": 2.58,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
+    "id": "puerto_ladario",
+    "fecha": "2026-12-24",
+    "nivel": 1.49,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082001&page=1"
+  },
+  {
+    "id": "puerto_murtinho",
+    "fecha": "2026-12-24",
+    "nivel": 7.34,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
   }
 ]

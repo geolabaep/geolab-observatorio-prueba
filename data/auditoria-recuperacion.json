@@ -1,53 +1,45 @@
 {
-  "actualizadoEn": "2026-12-24T18:13:29.335Z",
+  "actualizadoEn": "2026-12-25T18:14:28.011Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-11-25",
-  "hasta": "2026-12-24",
+  "desde": "2026-11-26",
+  "hasta": "2026-12-25",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 0,
-  "total": 574,
-  "pendientes": 61,
+  "agregados": 9,
+  "total": 583,
+  "pendientes": 51,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 2,
       "faltantesAntes": 2,
-      "faltantesDespues": 2,
-      "fechasPendientes": [
-        "2026-12-23",
-        "2026-12-24"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "puerto_murtinho": {
       "codigo": "2000082002",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 2,
       "faltantesAntes": 2,
-      "faltantesDespues": 2,
-      "fechasPendientes": [
-        "2026-12-23",
-        "2026-12-24"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "caceres": {
       "codigo": "2000082003",
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 2,
       "faltantesAntes": 3,
-      "faltantesDespues": 3,
+      "faltantesDespues": 1,
       "fechasPendientes": [
-        "2026-12-17",
-        "2026-12-23",
-        "2026-12-24"
+        "2026-12-17"
       ]
     },
     "isla_margarita": {
@@ -82,15 +74,13 @@
     },
     "vallemi": {
       "codigo": "2000086088",
-      "paginas": 2,
+      "paginas": 0,
       "completo": true,
-      "registrosConsultados": 30,
+      "registrosConsultados": 0,
       "recuperados": 0,
-      "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-11-25"
-      ]
+      "faltantesAntes": 0,
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "concepcion": {
       "codigo": "2000086134",
@@ -221,14 +211,13 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 1,
       "faltantesAntes": 4,
-      "faltantesDespues": 4,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-06",
         "2026-12-07",
-        "2026-12-23",
-        "2026-12-24"
+        "2026-12-25"
       ]
     },
     "cerrito": {
@@ -293,15 +282,13 @@
     },
     "ita_cora": {
       "codigo": "2000086288",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 1,
       "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2026-12-22"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "san_cosme": {
       "codigo": "2000086295",
@@ -320,15 +307,14 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 1,
       "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesDespues": 4,
       "fechasPendientes": [
         "2026-12-04",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-23",
-        "2026-12-24"
+        "2026-12-25"
       ]
     },
     "pozo_hondo": {
@@ -353,7 +339,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
@@ -382,7 +367,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ]
     },
     "estacion_arirai": {

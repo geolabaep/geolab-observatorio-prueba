@@ -19,20 +19,14 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-25T19:00:33.768592+00:00"
+    "retrievedAt": "2026-12-26T06:39:26.868139+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-25T19:00:33.768592+00:00",
+    "retrievedAt": "2026-12-26T06:39:26.868139+00:00",
     "points": [
-      {
-        "fecha": "2026-12-26",
-        "river_discharge_mean": 0.67,
-        "river_discharge_p25": 0.67,
-        "river_discharge_p75": 0.67
-      },
       {
         "fecha": "2026-12-27",
         "river_discharge_mean": 1.04,
@@ -68,6 +62,12 @@
         "river_discharge_mean": 4.81,
         "river_discharge_p25": 2.11,
         "river_discharge_p75": 6.27
+      },
+      {
+        "fecha": "2027-01-02",
+        "river_discharge_mean": 4.53,
+        "river_discharge_p25": 2.07,
+        "river_discharge_p75": 5.49
       }
     ],
     "grid": {
@@ -86,42 +86,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-25T19:00:33.768592+00:00",
+    "retrievedAt": "2026-12-26T06:39:26.868139+00:00",
     "points": [
       {
-        "fecha": "2026-12-26",
-        "precipitation_sum": 6.0,
-        "precipitation_probability_max": 80
-      },
-      {
         "fecha": "2026-12-27",
-        "precipitation_sum": 13.1,
-        "precipitation_probability_max": 86
+        "precipitation_sum": 16.8,
+        "precipitation_probability_max": 94
       },
       {
         "fecha": "2026-12-28",
-        "precipitation_sum": 27.2,
-        "precipitation_probability_max": 84
-      },
-      {
-        "fecha": "2026-12-29",
-        "precipitation_sum": 6.5,
-        "precipitation_probability_max": 69
-      },
-      {
-        "fecha": "2026-12-30",
-        "precipitation_sum": 18.9,
-        "precipitation_probability_max": 60
-      },
-      {
-        "fecha": "2026-12-31",
-        "precipitation_sum": 28.4,
+        "precipitation_sum": 8.1,
         "precipitation_probability_max": 78
       },
       {
+        "fecha": "2026-12-29",
+        "precipitation_sum": 0.0,
+        "precipitation_probability_max": 53
+      },
+      {
+        "fecha": "2026-12-30",
+        "precipitation_sum": 15.9,
+        "precipitation_probability_max": 63
+      },
+      {
+        "fecha": "2026-12-31",
+        "precipitation_sum": 25.2,
+        "precipitation_probability_max": 82
+      },
+      {
         "fecha": "2027-01-01",
-        "precipitation_sum": 17.2,
-        "precipitation_probability_max": 69
+        "precipitation_sum": 38.6,
+        "precipitation_probability_max": 75
+      },
+      {
+        "fecha": "2027-01-02",
+        "precipitation_sum": 16.4,
+        "precipitation_probability_max": 77
       }
     ],
     "grid": {
@@ -135,13 +135,16 @@
     }
   },
   "ina": {
-    "status": "available",
+    "status": "unavailable",
     "issued": "2026-12-23",
     "source": "https://alerta.ina.gob.ar/a5/diario/reporte_diario",
     "retrievedAt": "2026-12-25T19:00:33.768592+00:00",
     "summary": "El río Paraguay se observa en franco ascenso en aguas altas en Puerto Pilcomayo y en Formosa , en sintonía con el tránsito de onda de crecida significativa en curso, por efecto de las lluvias abundantes registradas en el tramo medio e inferior desde la última década noviembre. Actualmente, se observa notoria excedencia de los niveles de Alerta y Evacuación tanto en Puerto Pilcomayo , como en Formosa . Durante los próximos 7 días se espera que continúe en ascenso en aguas altas , puesto las últimas lluvias registradas. Asimismo, durante los próximos 15 días todavía es probable observar eventos de precipitación , aunque de menor magnitud. Por l",
-    "points": []
+    "points": [],
+    "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-25T19:00:33.768592+00:00",
-  "errors": {}
+  "checkedAt": "2026-12-26T06:39:26.868139+00:00",
+  "errors": {
+    "ina": "Informe INA fuera de vigencia"
+  }
 }

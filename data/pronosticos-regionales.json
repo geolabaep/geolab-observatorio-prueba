@@ -19,13 +19,13 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-26T13:45:59.945021+00:00"
+    "retrievedAt": "2026-12-26T22:25:35.300689+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-26T13:45:59.945021+00:00",
+    "retrievedAt": "2026-12-26T22:25:35.300689+00:00",
     "points": [
       {
         "fecha": "2026-12-27",
@@ -86,41 +86,41 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-26T13:45:59.945021+00:00",
+    "retrievedAt": "2026-12-26T22:25:35.300689+00:00",
     "points": [
       {
         "fecha": "2026-12-27",
-        "precipitation_sum": 22.0,
-        "precipitation_probability_max": 86
+        "precipitation_sum": 7.7,
+        "precipitation_probability_max": 89
       },
       {
         "fecha": "2026-12-28",
-        "precipitation_sum": 12.4,
-        "precipitation_probability_max": 82
+        "precipitation_sum": 29.7,
+        "precipitation_probability_max": 87
       },
       {
         "fecha": "2026-12-29",
-        "precipitation_sum": 2.2,
-        "precipitation_probability_max": 53
+        "precipitation_sum": 11.9,
+        "precipitation_probability_max": 59
       },
       {
         "fecha": "2026-12-30",
-        "precipitation_sum": 24.8,
-        "precipitation_probability_max": 64
+        "precipitation_sum": 15.0,
+        "precipitation_probability_max": 70
       },
       {
         "fecha": "2026-12-31",
-        "precipitation_sum": 55.5,
-        "precipitation_probability_max": 88
+        "precipitation_sum": 61.5,
+        "precipitation_probability_max": 90
       },
       {
         "fecha": "2027-01-01",
-        "precipitation_sum": 1.9,
+        "precipitation_sum": 1.8,
         "precipitation_probability_max": 75
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 1.2,
+        "precipitation_sum": 7.8,
         "precipitation_probability_max": 78
       }
     ],
@@ -143,7 +143,7 @@
     "points": [],
     "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-26T13:45:59.945021+00:00",
+  "checkedAt": "2026-12-26T22:25:35.300689+00:00",
   "errors": {
     "ina": "Informe INA fuera de vigencia"
   }

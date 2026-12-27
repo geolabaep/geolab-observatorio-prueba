@@ -19,55 +19,55 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-27T06:34:12.357370+00:00"
+    "retrievedAt": "2026-12-27T13:58:30.559925+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-27T06:34:12.357370+00:00",
+    "retrievedAt": "2026-12-27T13:58:30.559925+00:00",
     "points": [
       {
         "fecha": "2026-12-28",
-        "river_discharge_mean": 3.18,
-        "river_discharge_p25": 1.84,
-        "river_discharge_p75": 4.12
+        "river_discharge_mean": 2.5,
+        "river_discharge_p25": 1.42,
+        "river_discharge_p75": 3.29
       },
       {
         "fecha": "2026-12-29",
-        "river_discharge_mean": 2.95,
-        "river_discharge_p25": 1.84,
-        "river_discharge_p75": 3.74
+        "river_discharge_mean": 3.37,
+        "river_discharge_p25": 2.15,
+        "river_discharge_p75": 4.7
       },
       {
         "fecha": "2026-12-30",
-        "river_discharge_mean": 2.45,
-        "river_discharge_p25": 1.37,
-        "river_discharge_p75": 3.24
+        "river_discharge_mean": 2.62,
+        "river_discharge_p25": 1.56,
+        "river_discharge_p75": 3.2
       },
       {
         "fecha": "2026-12-31",
-        "river_discharge_mean": 2.69,
-        "river_discharge_p25": 1.04,
-        "river_discharge_p75": 3.59
+        "river_discharge_mean": 2.73,
+        "river_discharge_p25": 1.17,
+        "river_discharge_p75": 3.79
       },
       {
         "fecha": "2027-01-01",
-        "river_discharge_mean": 5.78,
-        "river_discharge_p25": 3.97,
-        "river_discharge_p75": 7.52
+        "river_discharge_mean": 6.98,
+        "river_discharge_p25": 4.14,
+        "river_discharge_p75": 8.33
       },
       {
         "fecha": "2027-01-02",
-        "river_discharge_mean": 3.22,
-        "river_discharge_p25": 2.05,
-        "river_discharge_p75": 3.92
+        "river_discharge_mean": 3.54,
+        "river_discharge_p25": 1.99,
+        "river_discharge_p75": 3.91
       },
       {
         "fecha": "2027-01-03",
-        "river_discharge_mean": 2.46,
-        "river_discharge_p25": 1.43,
-        "river_discharge_p75": 2.62
+        "river_discharge_mean": 2.21,
+        "river_discharge_p25": 1.25,
+        "river_discharge_p75": 2.61
       }
     ],
     "grid": {
@@ -86,42 +86,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-27T06:34:12.357370+00:00",
+    "retrievedAt": "2026-12-27T13:58:30.559925+00:00",
     "points": [
       {
         "fecha": "2026-12-28",
-        "precipitation_sum": 8.3,
-        "precipitation_probability_max": 90
+        "precipitation_sum": 14.7,
+        "precipitation_probability_max": 92
       },
       {
         "fecha": "2026-12-29",
-        "precipitation_sum": 9.7,
-        "precipitation_probability_max": 59
+        "precipitation_sum": 7.8,
+        "precipitation_probability_max": 61
       },
       {
         "fecha": "2026-12-30",
-        "precipitation_sum": 18.2,
-        "precipitation_probability_max": 75
+        "precipitation_sum": 42.2,
+        "precipitation_probability_max": 84
       },
       {
         "fecha": "2026-12-31",
-        "precipitation_sum": 22.6,
-        "precipitation_probability_max": 97
+        "precipitation_sum": 10.5,
+        "precipitation_probability_max": 96
       },
       {
         "fecha": "2027-01-01",
-        "precipitation_sum": 2.1,
-        "precipitation_probability_max": 67
+        "precipitation_sum": 18.5,
+        "precipitation_probability_max": 61
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 7.8,
-        "precipitation_probability_max": 77
+        "precipitation_sum": 3.7,
+        "precipitation_probability_max": 83
       },
       {
         "fecha": "2027-01-03",
-        "precipitation_sum": 5.4,
-        "precipitation_probability_max": 73
+        "precipitation_sum": 7.6,
+        "precipitation_probability_max": 77
       }
     ],
     "grid": {
@@ -143,7 +143,7 @@
     "points": [],
     "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-27T06:34:12.357370+00:00",
+  "checkedAt": "2026-12-27T13:58:30.559925+00:00",
   "errors": {
     "ina": "Informe INA fuera de vigencia"
   }

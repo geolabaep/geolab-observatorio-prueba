@@ -19,20 +19,14 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-27T22:39:29.649633+00:00"
+    "retrievedAt": "2026-12-28T07:24:37.477689+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-27T22:39:29.649633+00:00",
+    "retrievedAt": "2026-12-28T07:24:37.477689+00:00",
     "points": [
-      {
-        "fecha": "2026-12-28",
-        "river_discharge_mean": 2.5,
-        "river_discharge_p25": 1.42,
-        "river_discharge_p75": 3.29
-      },
       {
         "fecha": "2026-12-29",
         "river_discharge_mean": 3.37,
@@ -68,6 +62,12 @@
         "river_discharge_mean": 2.21,
         "river_discharge_p25": 1.25,
         "river_discharge_p75": 2.61
+      },
+      {
+        "fecha": "2027-01-04",
+        "river_discharge_mean": 1.74,
+        "river_discharge_p25": 1.05,
+        "river_discharge_p75": 2.16
       }
     ],
     "grid": {
@@ -86,42 +86,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-27T22:39:29.649633+00:00",
+    "retrievedAt": "2026-12-28T07:24:37.477689+00:00",
     "points": [
       {
-        "fecha": "2026-12-28",
-        "precipitation_sum": 24.6,
-        "precipitation_probability_max": 96
-      },
-      {
         "fecha": "2026-12-29",
-        "precipitation_sum": 3.2,
-        "precipitation_probability_max": 49
+        "precipitation_sum": 21.5,
+        "precipitation_probability_max": 47
       },
       {
         "fecha": "2026-12-30",
-        "precipitation_sum": 16.1,
-        "precipitation_probability_max": 85
+        "precipitation_sum": 21.9,
+        "precipitation_probability_max": 87
       },
       {
         "fecha": "2026-12-31",
-        "precipitation_sum": 14.1,
-        "precipitation_probability_max": 88
+        "precipitation_sum": 9.2,
+        "precipitation_probability_max": 98
       },
       {
         "fecha": "2027-01-01",
-        "precipitation_sum": 2.1,
+        "precipitation_sum": 5.1,
         "precipitation_probability_max": 71
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 4.2,
-        "precipitation_probability_max": 83
+        "precipitation_sum": 6.0,
+        "precipitation_probability_max": 82
       },
       {
         "fecha": "2027-01-03",
-        "precipitation_sum": 6.0,
-        "precipitation_probability_max": 77
+        "precipitation_sum": 1.2,
+        "precipitation_probability_max": 78
+      },
+      {
+        "fecha": "2027-01-04",
+        "precipitation_sum": 18.0,
+        "precipitation_probability_max": 83
       }
     ],
     "grid": {
@@ -143,7 +143,7 @@
     "points": [],
     "lastError": "Informe INA fuera de vigencia"
   },
-  "checkedAt": "2026-12-27T22:39:29.649633+00:00",
+  "checkedAt": "2026-12-28T07:24:37.477689+00:00",
   "errors": {
     "ina": "Informe INA fuera de vigencia"
   }

@@ -19,55 +19,55 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-28T07:24:37.477689+00:00"
+    "retrievedAt": "2026-12-28T22:59:03.360872+00:00"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-28T07:24:37.477689+00:00",
+    "retrievedAt": "2026-12-28T22:59:03.360872+00:00",
     "points": [
       {
         "fecha": "2026-12-29",
-        "river_discharge_mean": 3.37,
-        "river_discharge_p25": 2.15,
-        "river_discharge_p75": 4.7
+        "river_discharge_mean": 2.52,
+        "river_discharge_p25": 1.91,
+        "river_discharge_p75": 3.01
       },
       {
         "fecha": "2026-12-30",
-        "river_discharge_mean": 2.62,
-        "river_discharge_p25": 1.56,
-        "river_discharge_p75": 3.2
+        "river_discharge_mean": 2.41,
+        "river_discharge_p25": 1.53,
+        "river_discharge_p75": 3.09
       },
       {
         "fecha": "2026-12-31",
-        "river_discharge_mean": 2.73,
-        "river_discharge_p25": 1.17,
-        "river_discharge_p75": 3.79
+        "river_discharge_mean": 2.63,
+        "river_discharge_p25": 1.51,
+        "river_discharge_p75": 3.4
       },
       {
         "fecha": "2027-01-01",
-        "river_discharge_mean": 6.98,
-        "river_discharge_p25": 4.14,
-        "river_discharge_p75": 8.33
+        "river_discharge_mean": 5.33,
+        "river_discharge_p25": 3.32,
+        "river_discharge_p75": 6.18
       },
       {
         "fecha": "2027-01-02",
-        "river_discharge_mean": 3.54,
-        "river_discharge_p25": 1.99,
-        "river_discharge_p75": 3.91
+        "river_discharge_mean": 2.19,
+        "river_discharge_p25": 1.63,
+        "river_discharge_p75": 2.6
       },
       {
         "fecha": "2027-01-03",
-        "river_discharge_mean": 2.21,
-        "river_discharge_p25": 1.25,
-        "river_discharge_p75": 2.61
+        "river_discharge_mean": 1.51,
+        "river_discharge_p25": 0.98,
+        "river_discharge_p75": 1.82
       },
       {
         "fecha": "2027-01-04",
-        "river_discharge_mean": 1.74,
-        "river_discharge_p25": 1.05,
-        "river_discharge_p75": 2.16
+        "river_discharge_mean": 1.7,
+        "river_discharge_p25": 0.89,
+        "river_discharge_p75": 1.84
       }
     ],
     "grid": {
@@ -86,42 +86,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-28T07:24:37.477689+00:00",
+    "retrievedAt": "2026-12-28T22:59:03.360872+00:00",
     "points": [
       {
         "fecha": "2026-12-29",
-        "precipitation_sum": 21.5,
-        "precipitation_probability_max": 47
+        "precipitation_sum": 6.6,
+        "precipitation_probability_max": 57
       },
       {
         "fecha": "2026-12-30",
-        "precipitation_sum": 21.9,
-        "precipitation_probability_max": 87
-      },
-      {
-        "fecha": "2026-12-31",
-        "precipitation_sum": 9.2,
+        "precipitation_sum": 27.2,
         "precipitation_probability_max": 98
       },
       {
+        "fecha": "2026-12-31",
+        "precipitation_sum": 16.0,
+        "precipitation_probability_max": 100
+      },
+      {
         "fecha": "2027-01-01",
-        "precipitation_sum": 5.1,
-        "precipitation_probability_max": 71
+        "precipitation_sum": 7.2,
+        "precipitation_probability_max": 51
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 6.0,
-        "precipitation_probability_max": 82
+        "precipitation_sum": 7.5,
+        "precipitation_probability_max": 55
       },
       {
         "fecha": "2027-01-03",
-        "precipitation_sum": 1.2,
+        "precipitation_sum": 10.8,
         "precipitation_probability_max": 78
       },
       {
         "fecha": "2027-01-04",
         "precipitation_sum": 18.0,
-        "precipitation_probability_max": 83
+        "precipitation_probability_max": 73
       }
     ],
     "grid": {
@@ -141,10 +141,10 @@
     "retrievedAt": "2026-12-25T19:00:33.768592+00:00",
     "summary": "El río Paraguay se observa en franco ascenso en aguas altas en Puerto Pilcomayo y en Formosa , en sintonía con el tránsito de onda de crecida significativa en curso, por efecto de las lluvias abundantes registradas en el tramo medio e inferior desde la última década noviembre. Actualmente, se observa notoria excedencia de los niveles de Alerta y Evacuación tanto en Puerto Pilcomayo , como en Formosa . Durante los próximos 7 días se espera que continúe en ascenso en aguas altas , puesto las últimas lluvias registradas. Asimismo, durante los próximos 15 días todavía es probable observar eventos de precipitación , aunque de menor magnitud. Por l",
     "points": [],
-    "lastError": "Informe INA fuera de vigencia"
+    "lastError": "No se encontró perspectiva del tramo Paraguay"
   },
-  "checkedAt": "2026-12-28T07:24:37.477689+00:00",
+  "checkedAt": "2026-12-28T22:59:03.360872+00:00",
   "errors": {
-    "ina": "Informe INA fuera de vigencia"
+    "ina": "No se encontró perspectiva del tramo Paraguay"
   }
 }

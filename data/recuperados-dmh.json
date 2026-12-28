@@ -3391,6 +3391,12 @@
   },
   {
     "id": "caceres",
+    "fecha": "2026-12-17",
+    "nivel": 2.26,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
+  },
+  {
+    "id": "caceres",
     "fecha": "2026-12-18",
     "nivel": 2.37,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082003&page=1"
@@ -3514,5 +3520,11 @@
     "fecha": "2026-12-26",
     "nivel": 7.22,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000082002&page=1"
+  },
+  {
+    "id": "encarnacion",
+    "fecha": "2026-12-27",
+    "nivel": 10.27,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086297&page=1"
   }
 ]

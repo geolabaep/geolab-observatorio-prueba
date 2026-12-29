@@ -1,6 +1,6 @@
 {
   "dmh": {
-    "status": "verified",
+    "status": "unavailable",
     "station": "2000086218",
     "issued": "2026-12-21",
     "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_21dic2026-3.pdf",
@@ -19,20 +19,15 @@
         "nivel": 9.97
       }
     ],
-    "retrievedAt": "2026-12-28T22:59:03.360872+00:00"
+    "retrievedAt": "2026-12-28T22:59:03.360872+00:00",
+    "lastError": "Última emisión fuera de vigencia"
   },
   "glofas": {
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-28T22:59:03.360872+00:00",
+    "retrievedAt": "2026-12-29T07:40:22.436902+00:00",
     "points": [
-      {
-        "fecha": "2026-12-29",
-        "river_discharge_mean": 2.52,
-        "river_discharge_p25": 1.91,
-        "river_discharge_p75": 3.01
-      },
       {
         "fecha": "2026-12-30",
         "river_discharge_mean": 2.41,
@@ -68,6 +63,12 @@
         "river_discharge_mean": 1.7,
         "river_discharge_p25": 0.89,
         "river_discharge_p75": 1.84
+      },
+      {
+        "fecha": "2027-01-05",
+        "river_discharge_mean": 1.71,
+        "river_discharge_p25": 0.91,
+        "river_discharge_p75": 2.06
       }
     ],
     "grid": {
@@ -86,42 +87,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-28T22:59:03.360872+00:00",
+    "retrievedAt": "2026-12-29T07:40:22.436902+00:00",
     "points": [
       {
-        "fecha": "2026-12-29",
-        "precipitation_sum": 6.6,
-        "precipitation_probability_max": 57
-      },
-      {
         "fecha": "2026-12-30",
-        "precipitation_sum": 27.2,
-        "precipitation_probability_max": 98
+        "precipitation_sum": 11.4,
+        "precipitation_probability_max": 92
       },
       {
         "fecha": "2026-12-31",
-        "precipitation_sum": 16.0,
-        "precipitation_probability_max": 100
+        "precipitation_sum": 19.3,
+        "precipitation_probability_max": 99
       },
       {
         "fecha": "2027-01-01",
-        "precipitation_sum": 7.2,
-        "precipitation_probability_max": 51
+        "precipitation_sum": 5.2,
+        "precipitation_probability_max": 61
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 7.5,
-        "precipitation_probability_max": 55
+        "precipitation_sum": 3.0,
+        "precipitation_probability_max": 76
       },
       {
         "fecha": "2027-01-03",
-        "precipitation_sum": 10.8,
-        "precipitation_probability_max": 78
+        "precipitation_sum": 6.5,
+        "precipitation_probability_max": 86
       },
       {
         "fecha": "2027-01-04",
-        "precipitation_sum": 18.0,
-        "precipitation_probability_max": 73
+        "precipitation_sum": 28.0,
+        "precipitation_probability_max": 89
+      },
+      {
+        "fecha": "2027-01-05",
+        "precipitation_sum": 2.4,
+        "precipitation_probability_max": 83
       }
     ],
     "grid": {
@@ -143,8 +144,9 @@
     "points": [],
     "lastError": "No se encontró perspectiva del tramo Paraguay"
   },
-  "checkedAt": "2026-12-28T22:59:03.360872+00:00",
+  "checkedAt": "2026-12-29T07:40:22.436902+00:00",
   "errors": {
+    "dmh": "Última emisión fuera de vigencia",
     "ina": "No se encontró perspectiva del tramo Paraguay"
   }
 }

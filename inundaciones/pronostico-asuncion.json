@@ -1,22 +1,8 @@
 {
-  "status": "verified",
+  "status": "pending",
   "station": "2000086218",
-  "issued": "2026-12-21",
-  "source": "https://www.meteorologia.gov.py/wp-content/uploads/2026/12/Boletin_hidrologico_21dic2026-3.pdf",
-  "uncertainty": 0.2,
-  "baseline": {
-    "fecha": "2026-12-21",
-    "nivel": 8.5
-  },
-  "points": [
-    {
-      "fecha": "2026-12-28",
-      "nivel": 9.84
-    },
-    {
-      "fecha": "2027-01-04",
-      "nivel": 9.97
-    }
-  ],
-  "retrievedAt": "2026-12-28T22:59:03.360872+00:00"
+  "issued": "2026-12-29",
+  "source": "https://www.meteorologia.gov.py/pub_cat/pronostico-hidrologico/",
+  "points": [],
+  "reason": "Última emisión fuera de vigencia"
 }

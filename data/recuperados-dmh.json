@@ -3526,5 +3526,11 @@
     "fecha": "2026-12-27",
     "nivel": 10.27,
     "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086297&page=1"
+  },
+  {
+    "id": "bahia_negra",
+    "fecha": "2026-12-28",
+    "nivel": 4.9,
+    "source": "https://www.meteorologia.gov.py/nivel-rio/vermas_convencional.php?code=2000086033&page=1"
   }
 ]

@@ -26,14 +26,8 @@
     "status": "unvalidated",
     "source": "https://open-meteo.com/en/docs/flood-api",
     "request": "https://flood-api.open-meteo.com/v1/flood?latitude=-25.275981&longitude=-57.640603&daily=river_discharge_mean%2Criver_discharge_p25%2Criver_discharge_p75&forecast_days=9&timezone=GMT&models=forecast_v4",
-    "retrievedAt": "2026-12-30T19:54:17.341593+00:00",
+    "retrievedAt": "2026-12-31T07:21:47.956595+00:00",
     "points": [
-      {
-        "fecha": "2026-12-31",
-        "river_discharge_mean": 2.33,
-        "river_discharge_p25": 1.55,
-        "river_discharge_p75": 2.99
-      },
       {
         "fecha": "2027-01-01",
         "river_discharge_mean": 4.65,
@@ -69,6 +63,12 @@
         "river_discharge_mean": 1.83,
         "river_discharge_p25": 1.11,
         "river_discharge_p75": 2.22
+      },
+      {
+        "fecha": "2027-01-07",
+        "river_discharge_mean": 1.1,
+        "river_discharge_p25": 0.73,
+        "river_discharge_p75": 1.24
       }
     ],
     "grid": {
@@ -87,42 +87,42 @@
     "status": "available",
     "source": "https://open-meteo.com/en/docs",
     "request": "https://api.open-meteo.com/v1/forecast?latitude=-25.3275&longitude=-57.64389&daily=precipitation_sum%2Cprecipitation_probability_max&timezone=America%2FAsuncion&forecast_days=8",
-    "retrievedAt": "2026-12-30T19:54:17.341593+00:00",
+    "retrievedAt": "2026-12-31T07:21:47.956595+00:00",
     "points": [
       {
-        "fecha": "2026-12-31",
-        "precipitation_sum": 0.3,
-        "precipitation_probability_max": 96
-      },
-      {
         "fecha": "2027-01-01",
-        "precipitation_sum": 3.5,
-        "precipitation_probability_max": 78
+        "precipitation_sum": 0.8,
+        "precipitation_probability_max": 49
       },
       {
         "fecha": "2027-01-02",
-        "precipitation_sum": 2.3,
-        "precipitation_probability_max": 67
+        "precipitation_sum": 4.4,
+        "precipitation_probability_max": 75
       },
       {
         "fecha": "2027-01-03",
-        "precipitation_sum": 15.7,
+        "precipitation_sum": 3.3,
         "precipitation_probability_max": 73
       },
       {
         "fecha": "2027-01-04",
-        "precipitation_sum": 12.5,
-        "precipitation_probability_max": 80
+        "precipitation_sum": 7.1,
+        "precipitation_probability_max": 78
       },
       {
         "fecha": "2027-01-05",
-        "precipitation_sum": 1.5,
-        "precipitation_probability_max": 67
+        "precipitation_sum": 0.7,
+        "precipitation_probability_max": 64
       },
       {
         "fecha": "2027-01-06",
         "precipitation_sum": 0.6,
-        "precipitation_probability_max": 64
+        "precipitation_probability_max": 50
+      },
+      {
+        "fecha": "2027-01-07",
+        "precipitation_sum": 14.4,
+        "precipitation_probability_max": 73
       }
     ],
     "grid": {
@@ -144,7 +144,7 @@
     "points": [],
     "lastError": "No se encontró perspectiva del tramo Paraguay"
   },
-  "checkedAt": "2026-12-30T19:54:17.341593+00:00",
+  "checkedAt": "2026-12-31T07:21:47.956595+00:00",
   "errors": {
     "dmh": "No se recuperó una tabla verificable de 2026-12-29",
     "ina": "No se encontró perspectiva del tramo Paraguay"

@@ -1,14 +1,14 @@
 {
-  "actualizadoEn": "2027-01-01T19:21:55.503Z",
+  "actualizadoEn": "2027-01-02T17:49:30.238Z",
   "fuente": "https://www.meteorologia.gov.py/nivel-rio/",
-  "desde": "2026-12-03",
-  "hasta": "2027-01-01",
+  "desde": "2026-12-04",
+  "hasta": "2027-01-02",
   "modo": "ultimos_30_dias",
   "estacionesTotales": 31,
   "estacionesProcesadas": 31,
-  "agregados": 0,
-  "total": 593,
-  "pendientes": 60,
+  "agregados": 6,
+  "total": 599,
+  "pendientes": 53,
   "estaciones": {
     "puerto_ladario": {
       "codigo": "2000082001",
@@ -19,7 +19,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2027-01-01"
+        "2027-01-02"
       ]
     },
     "puerto_murtinho": {
@@ -31,7 +31,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2027-01-01"
+        "2027-01-02"
       ]
     },
     "caceres": {
@@ -43,7 +43,7 @@
       "faltantesAntes": 1,
       "faltantesDespues": 1,
       "fechasPendientes": [
-        "2027-01-01"
+        "2027-01-02"
       ]
     },
     "isla_margarita": {
@@ -68,15 +68,13 @@
     },
     "bahia_negra": {
       "codigo": "2000086033",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 1,
       "faltantesAntes": 1,
-      "faltantesDespues": 1,
-      "fechasPendientes": [
-        "2027-01-01"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     },
     "vallemi": {
       "codigo": "2000086088",
@@ -217,15 +215,13 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 2,
       "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesDespues": 3,
       "fechasPendientes": [
         "2026-12-06",
         "2026-12-07",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
+        "2027-01-02"
       ]
     },
     "cerrito": {
@@ -315,15 +311,14 @@
       "paginas": 2,
       "completo": true,
       "registrosConsultados": 30,
-      "recuperados": 0,
+      "recuperados": 1,
       "faltantesAntes": 5,
-      "faltantesDespues": 5,
+      "faltantesDespues": 4,
       "fechasPendientes": [
         "2026-12-04",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-31",
-        "2027-01-01"
+        "2027-01-02"
       ]
     },
     "pozo_hondo": {
@@ -332,10 +327,9 @@
       "completo": true,
       "registrosConsultados": 30,
       "recuperados": 0,
-      "faltantesAntes": 3,
-      "faltantesDespues": 3,
+      "faltantesAntes": 2,
+      "faltantesDespues": 2,
       "fechasPendientes": [
-        "2026-12-03",
         "2026-12-20",
         "2026-12-30"
       ]
@@ -349,7 +343,6 @@
       "faltantesAntes": 30,
       "faltantesDespues": 30,
       "fechasPendientes": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -378,21 +371,19 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ]
     },
     "estacion_arirai": {
       "codigo": "2000086029",
-      "paginas": 2,
+      "paginas": 1,
       "completo": true,
-      "registrosConsultados": 30,
-      "recuperados": 0,
+      "registrosConsultados": 15,
+      "recuperados": 2,
       "faltantesAntes": 2,
-      "faltantesDespues": 2,
-      "fechasPendientes": [
-        "2026-12-31",
-        "2027-01-01"
-      ]
+      "faltantesDespues": 0,
+      "fechasPendientes": []
     }
   },
   "errores": []
